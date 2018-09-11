@@ -10,15 +10,15 @@ Forberedelse:
 * Have projekthåndbog, projektoplæg, projektrammeplan og opgaven "01 Projektstart" present 
   
 Dagsorden:  
-Tilstede: Benjamin og Mathias 
+Tilstede: Benjamin og Mathias  
 Referat:  Benjamin Nielsen
   
 Tirsdag - Vejledermøde  
-Sted:  
-Tidspunkt:   
+Sted:  Ø29-507-2  
+Tidspunkt: Kl. 12.30-13.15
 Forberedelse:  
 Dagsorden:  
-Tilstede:  
+Tilstede: Benjamin, Mathias  
 Referat:  
   
 Fredag - Projektarbejde  
