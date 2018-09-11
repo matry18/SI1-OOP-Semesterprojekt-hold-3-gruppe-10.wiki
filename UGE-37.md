@@ -4,14 +4,14 @@ Uge 37
   
 Tirsdag - Projektarbejde  
 Sted: Ø29-507-2  
-Tidspunkt: 08:00 - xx:xx     
+Tidspunkt: 12:30 - 13:15     
 Forberedelse:
 * Gennemført modul 1 og 2 i Online kurset i Problemorienteret projektarbejde
 * Have projekthåndbog, projektoplæg, projektrammeplan og opgaven "01 Projektstart" present 
   
 Dagsorden:  
-Tilstede: Benjamin og Mathias  
-Referat:  
+Tilstede: Benjamin, Patrick, Zohal, Sebastian og Mathias. Anders havde meldt afbud pga. dårligt knæ.   
+Referat: Mathias   
   
 Tirsdag - Vejledermøde  
 Sted:  Ø29-507-2  
@@ -34,7 +34,17 @@ Dagsorden:
    5.1 Forberedelse?  
    5.2 Punkter der er kendt allerede?  
 Tilstede: Benjamin, Mathias, Patrick, Sebastian og Zohal  
-Referat:  
+Referat: 
+•	Fælles vision for spillet. Behøver ikke at være særlig konkret, men skal give en ramme for projektet. Gradvist specificeres visionen med mål og delmål.  
+•	Materiale ligges i GitHub, så alle kan bidrage. Plural-sight med videoer om GitHub.  
+•	Projektkontrakt der formulerer krav til gruppedeltagerne. Se samarbejdsaftale på BB. Vi lægger kortene på bordet om, hvorfor man har / har ikke lavet det aftalte.  
+•	Til vejledningsmøder skal gruppen styre mødet og indholdet til det.  
+•	Vi skal fremadrettet kommunikere via BB, men indtil Jeppe får adgang til BB skal der skrives til følgende mail: mail@jeppeschmidt.dk mødeindkaldelse skal sendes seneste 24 timer inden.  
+•	Faste punkter: opfølgning på sidste uges punkter. Uddelegerede roller og opgaver mellem møderne.   
+•	Forventningsafstemning er af en stor betydende faktor, så det er vigtigt at have på plads inden man dykker ned i de forskellige lag i projektet. Dertil hører at lytte til de forskellige deltageres inputs.  
+•	Forberedelse til næste møde: Fokus på processtart med kontrakt / forventningsafstemning.  
+Indledende idéer -> overordnet beskrevet.
+ 
   
 Fredag - Projektarbejde  
 Sted: Ø29-507-2  
