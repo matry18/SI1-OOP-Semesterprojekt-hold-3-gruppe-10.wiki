@@ -15,7 +15,7 @@ Referat:  Benjamin Nielsen
   
 Tirsdag - Vejledermøde  
 Sted:  Ø29-507-2  
-Tidspunkt: Kl. 12.30-13.15
+Tidspunkt: Kl. 12.30-13.15  
 Forberedelse:  
 Dagsorden:  
 1. Præsentation  
