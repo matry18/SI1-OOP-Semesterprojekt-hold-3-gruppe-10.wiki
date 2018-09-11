@@ -14,5 +14,5 @@ Osv. kom med flere forslag til lokaliteter og handling.
 * Undervejs inde på slottet må du ikke være i samme lokale som den hvide dame, der går igen, da hen vil tage din sjæl med til det hinsides.
 * Du kan møde en fangevogter, troldmand, heks, riddere, tjenestefolk, prinsessen osv. De har forskellige atributter, der kan assistere dig i din søgen.
 
-# Doungen crawl
+# Dungeon crawl
 * Kan bevæge sig rundt i forskellige rum, finde items, løse quests.
