@@ -11,7 +11,7 @@ Forberedelse:
   
 Dagsorden:  
 Tilstede: Benjamin, Patrick, Zohal, Sebastian og Mathias. Anders havde meldt afbud pga. dårligt knæ.   
-Referat: Mathias   
+Referat: Vi har udarbejdet et udkast til en samarbejdsaftale og uploadet den på GitHub.   
   
 Tirsdag - Vejledermøde  
 Sted:  Ø29-507-2  
