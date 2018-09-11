@@ -48,9 +48,9 @@ Indledende idéer -> overordnet beskrevet.
   
 Fredag - Projektarbejde  
 Sted: Ø29-507-2  
-Tidspunkt:  
-Forberedelse:  
-Dagsorden:  
+Tidspunkt:  Aftales nærmere onsdag d. 12. september.
+Forberedelse: Læs samarbejdsaftale og kommenter herpå. Tænk over idéer til World of Zuul-koncept.
+Dagsorden:  Fælles præsentation af alle i gruppen. Review af samarbejdsaftalen. Brainstorming på World of Zuul-konceptet.  
 Tilstede:  
 Referat:  
   
