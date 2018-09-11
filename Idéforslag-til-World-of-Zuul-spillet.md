@@ -1,0 +1,15 @@
+# Uni-spillet
+* Du er på SDU og skal nå frem til Semesterstartsfesten inden kl. 21.00.
+* Før du ankommer til festen skal dit selvtillidsbarometer (mellem 1 og 10), være på min. 5.
+* Undervejs i spillet kan du bevæge dig igennem forskellige lokaliteter, som påvirker dit selvtillidsbarometer. F.eks. Du vinder i bordfodbold i kantinen, så din selvtillid stiger med 2. Du kan vælge mellem forsvar og angriber - vælges forsvarer scorer modstanderen på dig og din selvtillid falder. Vælger du angriber scorer du mål og din selvtillid stiger.
+* Hvert besøg i et lokale "koster" en halv time og spillet starter kl. 16.
+* Du leder forgæves efter en e-bog på biblioteket og din selvtillid falder.
+* Undervejs virker dit Eduroam ikke længere til din mobil, du besøger Studenterservice og de fikser dit Eduroam -> din selvtillid stiger.
+Osv. kom med flere forslag til lokaliteter og handling.
+* Undervejs i spillet må du ikke være i samme lokale som den farlige studiesekretær, der vil have dig til en ny studiestarsprøve.
+
+# Dark Castle
+* Du er på en gammel middelalderborg. Din spil-karakter er en ridder. Kongen på slottet har mistet sin kongekrone, som du skal finde frem til. Når du har fundet den skal du aflevere den til kongen, der vil give dig det halve kongerige og gifte sin datter bort til dig.
+* Inde på slottet skal du besøge forskellige rum, hvor du finder genstande og personer der kan hjælpe dig på din mission.
+* Undervejs inde på slottet må du ikke være i samme lokale som den hvide dame, der går igen, da hen vil tage din sjæl med til det hinsides.
+* Du kan møde en fangevogter, troldmand, heks, riddere, tjenestefolk, prinsessen osv. De har forskellige atributter, der kan assistere dig i din søgen.
