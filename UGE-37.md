@@ -34,7 +34,7 @@ Dagsorden:
    5.1 Forberedelse?  
    5.2 Punkter der er kendt allerede?  
 Tilstede: Benjamin, Mathias, Patrick, Sebastian og Zohal  
-Referat: 
+Referat:  
 •	Fælles vision for spillet. Behøver ikke at være særlig konkret, men skal give en ramme for projektet. Gradvist specificeres visionen med mål og delmål.  
 •	Materiale ligges i GitHub, så alle kan bidrage. Plural-sight med videoer om GitHub.  
 •	Projektkontrakt der formulerer krav til gruppedeltagerne. Se samarbejdsaftale på BB. Vi lægger kortene på bordet om, hvorfor man har / har ikke lavet det aftalte.  
