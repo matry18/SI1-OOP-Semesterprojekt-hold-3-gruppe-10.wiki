@@ -11,7 +11,7 @@ Forberedelse:
   
 Dagsorden:  
 Tilstede: Benjamin og Mathias  
-Referat:  Benjamin Nielsen
+Referat:  
   
 Tirsdag - Vejledermøde  
 Sted:  Ø29-507-2  
@@ -33,7 +33,7 @@ Dagsorden:
 5. Næste møde  
    5.1 Forberedelse?  
    5.2 Punkter der er kendt allerede?  
-Tilstede: Benjamin, Mathias  
+Tilstede: Benjamin, Mathias, Patrick, Sebastian og Zohal  
 Referat:  
   
 Fredag - Projektarbejde  
