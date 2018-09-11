@@ -11,7 +11,7 @@ Forberedelse:
   
 Dagsorden:  
 Tilstede: Benjamin, Patrick, Zohal, Sebastian og Mathias. Anders havde meldt afbud pga. dårligt knæ.   
-Referat: Vi har udarbejdet et udkast til en samarbejdsaftale og uploadet den på GitHub.   
+Referat: Vi har udarbejdet et udkast til en samarbejdsaftale og uploadet den på GitHub. Vi har præsenteret få idéer til World of Zuul-konceptet.  
   
 Tirsdag - Vejledermøde  
 Sted:  Ø29-507-2  
