@@ -18,6 +18,7 @@ Osv. kom med flere forslag til lokaliteter og handling.
 * Kan bevæge sig rundt i forskellige rum, finde items, løse quests.
 * Smadr monstre. Slå dem og du får nogle flere items.
 * Forbandelser
+* Måske inspireret af Munchkin
 
 # Kongerækken
 * Bevæger sig fra slot til slot.
