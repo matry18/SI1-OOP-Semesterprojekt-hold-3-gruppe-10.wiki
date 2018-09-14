@@ -14,8 +14,7 @@ Tirsdag - Vejledermøde
 Sted:  
 Tidspunkt: 8:15
 Forberedelse:  
-Dagsorden:  Mathias medbringer Munchkin, så vi kan viderebygge vores spilidé. Spilidé, samarbejdsaftale, samt teamroller skal præsenteres for Jeppe.
-
+Dagsorden:  Mathias medbringer Munchkin, så vi kan viderebygge vores spilidé. Spilidé, samarbejdsaftale, samt teamroller skal præsenteres for Jeppe. 
 Tilstede:  
 Referat:  
   
