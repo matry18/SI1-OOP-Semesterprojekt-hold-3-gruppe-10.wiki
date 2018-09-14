@@ -19,6 +19,7 @@ Osv. kom med flere forslag til lokaliteter og handling.
 * Smadr monstre. Slå dem og du får nogle flere items.
 * Forbandelser, som man skal prøve at undgå.
 * Måske inspireret af Munchkin.
+* Evt. quiz-spørgsmål til at slå monstrene.
 
 # Kongerækken
 * Bevæger sig fra slot til slot.
