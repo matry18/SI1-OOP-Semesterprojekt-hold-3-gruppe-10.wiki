@@ -25,3 +25,9 @@ Osv. kom med flere forslag til lokaliteter og handling.
 
 # Hogwarts rundt
 * Rundt på Hogwarts for at lære nye spells.
+
+# Tek-dysten
+* Rundt og slå de andre hold.
+
+# Trump i Det Hvide Hus
+* Rundt og klare 'præsidentielle' opgaver.
