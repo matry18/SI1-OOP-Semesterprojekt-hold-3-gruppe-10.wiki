@@ -6,6 +6,7 @@ stk. 4 Ved arbejde i gruppen forventes det, at der leveres en seriøs arbejdsind
 stk. 5 Det bestræbes at alle diskussioner foregår uden ordstyrer, men i tilfælde af voldsom diskussion bliver der påsat ordstyrer. Undtagelsesvis til møder, hvor der skal være en ordstyrer.  
 stk. 6 Det bestræbes at minimere overflødige diskussioner.  
 stk. 7 Det forventes af alle gruppemedlemmer har sat sig ind i materialet forud for alle møder.  
+stk. 8 Hvert gruppemedlem har ret til 5 min. pause pr. afviklede studietime. Undtagelsesvis er frokostpausen minimum 30 min. Der opfordres til at pauserne ligges samtidig gruppemedlemmerne imellem, for at øge effektiviteten.  
   
 §2 Fremmøde   
 stk. 1 Med mindre der aftales andet, er der mødepligt til alle forelæsninger for alle gruppens medlemmer.  
