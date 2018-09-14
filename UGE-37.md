@@ -51,6 +51,6 @@ Sted: Ø29-507-2
 Tidspunkt:  Aftales nærmere onsdag d. 12. september.
 Forberedelse: Læs samarbejdsaftale og kommenter herpå. Tænk over idéer til World of Zuul-koncept.
 Dagsorden:  Fælles præsentation af alle i gruppen. Review af samarbejdsaftalen. Brainstorming på World of Zuul-konceptet. Send dagsorden for næste vejledermøde, samt referat af sidste vejledermøde, til Jeppe.
-Tilstede:  Mathias, Benjamin, Patrick og Sebastian
-Referat:  
+Tilstede: Mathias, Benjamin, Patrick og Sebastian  
+Referat:  Vi gennemgik nogle få punkter i samarbejdsaftalen og tilføjede et punkt omkring pauser.  
   
