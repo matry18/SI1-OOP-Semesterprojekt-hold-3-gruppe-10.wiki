@@ -3,7 +3,7 @@ Gruppelog
 Uge 38  
   
 Tirsdag - Projektarbejde  
-Sted:  Ø29-507-2
+Sted:  Ø29-507-2  
 Tidspunkt:      
 Forberedelse:  
 Dagsorden:  
