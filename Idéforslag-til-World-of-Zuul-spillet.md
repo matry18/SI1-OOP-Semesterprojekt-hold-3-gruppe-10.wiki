@@ -17,7 +17,7 @@ Osv. kom med flere forslag til lokaliteter og handling.
 # Dungeon crawl
 * Kan bevæge sig rundt i forskellige rum, finde items, løse quests.
 
-# Kongeslotsspil
+# Kongerækken
 * Bevæger sig fra slot til slot.
 * Skal bruge items fra andre rum til at komme ind på slot.
 * Mød kongerne.
