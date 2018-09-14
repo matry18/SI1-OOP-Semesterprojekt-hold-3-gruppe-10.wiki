@@ -21,6 +21,7 @@ Osv. kom med flere forslag til lokaliteter og handling.
 * Måske inspireret af Munchkin.
 * Evt. quiz-spørgsmål til at slå monstrene.
 * Lang gang med rum til hver side. 2/3 monstre, 1/3 forbandelser.
+* Items lægger en level-værdi til spillerkarakteren. Kan også være andre effekter, der påvirker spillet.
 
 # Kongerækken
 * Bevæger sig fra slot til slot.
