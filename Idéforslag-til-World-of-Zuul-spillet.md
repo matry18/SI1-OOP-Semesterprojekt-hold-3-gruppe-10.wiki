@@ -16,6 +16,8 @@ Osv. kom med flere forslag til lokaliteter og handling.
 
 # Dungeon crawl
 * Kan bevæge sig rundt i forskellige rum, finde items, løse quests.
+* Smadr monstre. Slå dem og du får nogle flere items.
+* Forbandelser
 
 # Kongerækken
 * Bevæger sig fra slot til slot.
@@ -39,3 +41,4 @@ Osv. kom med flere forslag til lokaliteter og handling.
 * Missiler mod Nord Korea.
 * Tweets fra toilettet.
 * (Tage på kvinder??)
+
