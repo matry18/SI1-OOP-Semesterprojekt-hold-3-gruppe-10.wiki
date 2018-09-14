@@ -20,6 +20,7 @@ Osv. kom med flere forslag til lokaliteter og handling.
 * Forbandelser, som man skal prøve at undgå.
 * Måske inspireret af Munchkin.
 * Evt. quiz-spørgsmål til at slå monstrene.
+* Lang gang med rum til hver side. 2/3 monstre, 1/3 forbandelser.
 
 # Kongerækken
 * Bevæger sig fra slot til slot.
