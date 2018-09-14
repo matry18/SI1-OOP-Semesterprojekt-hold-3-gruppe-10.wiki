@@ -23,6 +23,11 @@ Osv. kom med flere forslag til lokaliteter og handling.
 * Mød kongerne.
 * "Zelda-perspektiv"
 
+# Kongespøgelser
+* Rend rundt og mød kongernes spøgelser.
+* De ved lidt om hvorfor hinanden døde.
+* Find ud af alle dødsårsager.
+
 # Hogwarts rundt
 * Rundt på Hogwarts for at lære nye spells.
 
@@ -31,3 +36,6 @@ Osv. kom med flere forslag til lokaliteter og handling.
 
 # Trump i Det Hvide Hus
 * Rundt og klare 'præsidentielle' opgaver.
+* Missiler mod Nord Korea.
+* Tweets fra toilettet.
+* (Tage på kvinder??)
