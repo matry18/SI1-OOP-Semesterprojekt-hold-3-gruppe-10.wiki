@@ -6,11 +6,11 @@ Mathias: 1. rolle: Koordinator og formidler. 2. rolle: Idémand og organisator.
 Zohal: 1. rolle: ? 2. rolle: ?  
    
 Idémand: (3)        -> Mathias
-Kontaktskaber: (1)  -> ...
-Koordinator: 1      -> 
-Opstarter: 2        -> 
-Analysator: 3 (1)   -> Anders
-Formidler: 1 (2)    -> Roterende
-Organisator: (2)    -> Mathias
-Afslutter: 2        -> 
-Specialist: 2 (1)   -> ...
+  Kontaktskaber: (1)  -> ...
+  Koordinator: 1      -> 
+  Opstarter: 2        -> 
+  Analysator: 3 (1)   -> Anders
+  Formidler: 1 (2)    -> Roterende
+  Organisator: (2)    -> Mathias
+  Afslutter: 2        -> 
+  Specialist: 2 (1)   -> ...
