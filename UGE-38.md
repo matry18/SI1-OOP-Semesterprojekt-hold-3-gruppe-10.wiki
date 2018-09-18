@@ -7,8 +7,8 @@ Sted:  Ø29-507-2
 Tidspunkt:      
 Forberedelse:  
 Dagsorden:  
-Tilstede: Benjamin, Mathias, Patrick og Sebastian   
-Referat:  
+Tilstede: Benjamin, Mathias, Patrick, Sebastian og Anders
+Referat: 
   
 Tirsdag - Vejledermøde  
 Sted:  
