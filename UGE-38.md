@@ -1,12 +1,13 @@
-Gruppelog
+# Gruppelog
   
-Uge 38  
+## Uge 38  
   
-Tirsdag - Projektarbejde  
+### Tirsdag - Projektarbejde  
 Sted:  Ø29-507-2  
 Tidspunkt: 8:15
 Forberedelse:  
-Dagsorden:  Mathias medbringer Munchkin så vi kan få en mere praktisk inspiration af hvordan vi kommer til at opbygge vores spil. Derudover husker diverse kaffe-elskere nogle termokander så man ikke går død tidligt.  
+### Dagsorden:  
+Mathias medbringer Munchkin så vi kan få en mere praktisk inspiration af hvordan vi kommer til at opbygge vores spil. Derudover husker diverse kaffe-elskere nogle termokander så man ikke går død tidligt.  
 Tilstede: Benjamin, Mathias, Patrick, Sebastian og Anders  
 Referat: Vi har spillet Munchkin siden morgenstunden for at få en bedre idé om hvad vores projekt skal opbygges på.
 Herefter lod vi os inspirere os til hvordan vi har tænkt os at lave det om til et spil.
@@ -20,11 +21,13 @@ Vi er kommet på nogle betingelser for spillet til en start:
 - Eventuel high-score system der er baseret på tid.
 - Vores idé til en "winning condition" er at man opnår et bestemt level, hvori man så vinder med det samme (det er tilladt at klappe sig selv på skulderen hvis dette sker).  
   
-Tirsdag - Vejledermøde  
+### Tirsdag - Vejledermøde  
 Sted:  Ø29-507-2  
 Tidspunkt: 12:30  
-Forberedelse:  Vi har nogle idéer og betingelser til vores projekt hvori vi gerne vil have feedback på hvilke begrænsninger eller mål vi skal sætte os for projektet.  
-Dagsorden:  Mathias medbringer Munchkin, så vi kan viderebygge vores spilidé. Spilidé, samarbejdsaftale, samt teamroller skal præsenteres for Jeppe. Vi vil også gerne diskutere, hvilket format Jeppe ønkser referater m.m. i.  
+### Forberedelse:  
+Vi har nogle idéer og betingelser til vores projekt hvori vi gerne vil have feedback på hvilke begrænsninger eller mål vi skal sætte os for projektet.  
+### Dagsorden:  
+Mathias medbringer Munchkin, så vi kan viderebygge vores spilidé. Spilidé, samarbejdsaftale, samt teamroller skal præsenteres for Jeppe. Vi vil også gerne diskutere, hvilket format Jeppe ønkser referater m.m. i.  
 Tilstede:  Benjamin, Mathias, Patrick, Sebastian og Anders  
 Referat: 
 - Indkaldelse i Outlook i stedet for.  
@@ -42,12 +45,12 @@ Referat:
   
 P.S. (Vejleder aftalen hører ikke sammen med samarbejdsaftalen).  
   
-Fredag - Projektarbejde  
+### Fredag - Projektarbejde  
 Sted: Ø31-508a-2  
 Tidspunkt: kl. 12-16  
-Forberedelse:  
+### Forberedelse:  
 - Hvert gruppemedlem forbereder 3 usercases til spillet.  
-Dagsorden:  
+### Dagsorden:  
 - Usercases til spillet.  
 - Udarbejdelse af vejlederaftale (tager udgangspunkt i vejlederaftale fra Black Board).  
 - Opsamling på materiale, format, Github og skabelon til Jeppe.  
