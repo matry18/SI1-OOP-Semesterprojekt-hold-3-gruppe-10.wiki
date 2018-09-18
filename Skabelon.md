@@ -5,12 +5,11 @@ Uge xx
 # Tirsdag - Projektarbejde  
 ### Sted:  
 ### Tidspunkt:      
+### Tilstede:  
 
 ## Forberedelse:  
 
 ## Dagsorden:  
-
-### Tilstede:  
 
 ## Referat:  
   
@@ -18,25 +17,23 @@ Uge xx
 
 ### Sted:  
 ### Tidspunkt:   
+### Tilstede:
 
 ## Forberedelse:  
 
 ## Dagsorden:  
-
-### Tilstede:  
-
+  
 ## Referat:  
   
 # Fredag - Projektarbejde  
 
 ### Sted:  
 ### Tidspunkt:  
+### Tilstede:
 
 ## Forberedelse:  
 
 ## Dagsorden:  
-
-### Tilstede:  
+  
 
 ## Referat:  
-  
