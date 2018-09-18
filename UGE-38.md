@@ -26,7 +26,21 @@ Tidspunkt: 12:30
 Forberedelse:  Vi har nogle idéer og betingelser til vores projekt hvori vi gerne vil have feedback på hvilke begrænsninger eller mål vi skal sætte os for projektet.  
 Dagsorden:  Mathias medbringer Munchkin, så vi kan viderebygge vores spilidé. Spilidé, samarbejdsaftale, samt teamroller skal præsenteres for Jeppe. Vi vil også gerne diskutere, hvilket format Jeppe ønkser referater m.m. i.  
 Tilstede:  Benjamin, Mathias, Patrick, Sebastian og Anders  
-Referat:  
+Referat: 
+- Indkaldelse i Outlook i stedet for.  
+- Noter til vejlederen om hvad vi vil have vores møde til at handle om, så vejlederen har en mulighed for at kunne forberede sig.  
+- **Format af filer** , gerne have separeret filer.  
+- Præsentationen er vigtigere fremfor formatet af filerne (fx i GitHub) --> fokus på at læseren i GitHub "skimmer" teksten.  
+- Få lavet en skabelon over vores "arbejdsplan?  
+- Sæt fokus på at i hvert fald én tager sig af at tage ansvar for (alle?) af Belbin's Teamroller, så at det ikke forbliver en "teamindsats" at nogle af disse roller bliver ført frem.  
+- **Skrum?** , det vigtigt at der er nogle der har ansvar for nogle forskellige områder i forhold til teamrollerne, idet at der ikke bliver sat for lidt fokus på det, så det bliver overladt til et "teamansvar".  
+- Nogle roller kan også kunne ekskluderes idet alle ikke har samme nødvendighed lige til et projekt som vores.  
+- Arbejd videre med til at skulle lave en specific vejlederaftale (en samarbejdsaftale mellem vejleder og projektgruppe).  
+- Tænk på at der skal være en rationel forklaring på vores handlinger i vores projektforløb. Forstået på den måde at man hele tiden skal kunne tænke "hvorfor gjorde vi det?" og svaret ikke ender på "fordi vi skulle".  
+- Processen kommer sekundært. Vi må gerne visionére os et "pissefedt" spil med alt muligt lir som et resultat, så kan vi tænke proces bagefter.  
+- Prøv at lave individuelle forventet cases i hvordan spillet kommer til at foregå, som vi kan tage op i betragtning og diskussion til projektarbejdet bagefter. Tænk mere bredt, prøv at beskrive spillet som helhed i stedet for specifikke "features", og tænk over selve målet (og hvordan vi når til målet).  
+  
+P.S. (Vejleder aftalen hører ikke sammen med samarbejdsaftalen).  
   
 Fredag - Projektarbejde  
 Sted:  
