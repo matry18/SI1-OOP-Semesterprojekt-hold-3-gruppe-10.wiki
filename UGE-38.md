@@ -43,10 +43,14 @@ Referat:
 P.S. (Vejleder aftalen hører ikke sammen med samarbejdsaftalen).  
   
 Fredag - Projektarbejde  
-Sted:  
-Tidspunkt:  
+Sted: Ø31-508a-2  
+Tidspunkt: kl. 12-16  
 Forberedelse:  
-Dagsorden: 
+- Hvert gruppemedlem forbereder 3 usercases til spillet.  
+Dagsorden:  
+- Usercases til spillet.  
+- Udarbejdelse af vejlederaftale (tager udgangspunkt i vejlederaftale fra Black Board).  
+- Opsamling på materiale, format, Github og skabelon til Jeppe.  
 Tilstede:  
 Referat:  
   
