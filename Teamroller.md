@@ -5,10 +5,10 @@ Anders: 1. rolle: opstarter, analysator og afslutter. 2. rolle: Idémand og form
 Mathias: 1. rolle: Koordinator og formidler. 2. rolle: Idémand og organisator.  
 Zohal: 1. rolle: ? 2. rolle: ?  
    
-Idémand: (3) …………………….-> Mathias
-Kontaktskaber: (1) …….-> ___
-Koordinator: 1 ……………….-> 
-Opstarter: 2 …………………….-> 
+Idémand: (3) …………………….-> Mathias  
+Kontaktskaber: (1) …….-> ___  
+Koordinator: 1 ……………….->  
+Opstarter: 2 …………………….->  
 Analysator: 3 (1) ……….-> Anders
 Formidler: 1 (2) ………….-> Roterende
 Organisator: (2) .....-> Mathias
