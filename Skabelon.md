@@ -1,11 +1,11 @@
 Gruppelog: Forslag til skabelon
   
-Uge xx  
+Titel - Uge xx  
   
 # Tirsdag - Projektarbejde  
-### Sted:  
-### Tidspunkt:      
-### Tilstede:  
+### Sted:              
+### Tidspunkt:        
+### Tilstede:         
 
 ## Forberedelse:  
 
@@ -15,11 +15,11 @@ Uge xx
   
 # Tirsdag - Vejledermøde  
 
-### Sted:  
-### Tidspunkt:   
-### Tilstede:
+### Sted:            
+### Tidspunkt:        
+### Tilstede:         
 
-## Forberedelse:  
+## Forberedelse:     
 
 ## Dagsorden:  
   
@@ -27,13 +27,12 @@ Uge xx
   
 # Fredag - Projektarbejde  
 
-### Sted:  
-### Tidspunkt:  
-### Tilstede:
+### Sted:               
+### Tidspunkt:            
+### Tilstede:             
 
 ## Forberedelse:  
 
 ## Dagsorden:  
   
-
 ## Referat:  
