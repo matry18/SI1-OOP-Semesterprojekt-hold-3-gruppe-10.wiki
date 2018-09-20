@@ -45,9 +45,11 @@ Referat:
   
 P.S. (Vejleder aftalen hører ikke sammen med samarbejdsaftalen).  
   
-### Fredag - Projektarbejde  
-Sted: Ø31-508a-2  
-Tidspunkt: kl. 12-16  
+### Torsdag - Projektarbejde  
+Sted: Ø27-512-2  
+Tidspunkt: kl. 16-17
+### Ændring!  
+Vi besluttede at flytte fredagspunkterne til et torsdagsmøde, efter dagens undervisning. Dette har medført en ændring i forberedelse og dagsorden.
 ### Forberedelse:  
 - Hvert gruppemedlem forbereder 3 usercases til spillet.  
 ### Dagsorden:  
