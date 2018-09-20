@@ -2,7 +2,7 @@ Uge 39
   
 # Tirsdag - Projektarbejde  
 ### Sted: Ø29-507-2             
-### Tidspunkt:        
+### Tidspunkt: 10.00       
 ### Tilstede:         
 
 ## Forberedelse:  
@@ -10,8 +10,9 @@ Uge 39
 
 ## Dagsorden:  
 - Usercases til spillet.  
-- Vejlederaftale.  
-- Opsamling på materiale, format, Github og skabelon til Jeppe.  
+- Revidering af vejlederaftale.  
+- Opsamling på materiale, format, Github til Jeppe.  
+- Visionspapir.  
 
 ## Referat:  
   
@@ -24,7 +25,8 @@ Uge 39
 ## Forberedelse:     
 
 ## Dagsorden:  
-  
+- Usercases  
+- Problemformulering  
 ## Referat:  
   
 # Fredag - Projektarbejde  
