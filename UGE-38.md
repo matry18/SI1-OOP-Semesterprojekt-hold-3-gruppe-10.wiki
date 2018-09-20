@@ -55,6 +55,6 @@ Vi besluttede at flytte fredagspunkterne til et torsdagsmøde, efter dagens unde
 ### Dagsorden:  
 - Udarbejdelse af vejlederaftale (tager udgangspunkt i vejlederaftale fra Black Board).  
 Tilstede: Patrick, Benjamin, Sebastian og Mathias. Anders er ikke tilstede.  
-Referat:  
+### Referat:  
 - Vi fik opdateret vores skabelon for vores ugelog, som fremadrettet bruges.  
 - Vi udarbejdede første udkast til en vejlederaftale. Aftalen samt referater, mødeindkaldelse m.m. vil blive sendt til Jeppe af Anders.
