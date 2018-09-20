@@ -5,7 +5,8 @@ Uge 39
 ### Tidspunkt:        
 ### Tilstede:         
 
-## Forberedelse:  - Hvert gruppemedlem forbereder 3 usercases til spillet.  
+## Forberedelse:  
+- Hvert gruppemedlem forbereder 3 usercases til spillet.  
 
 ## Dagsorden:  
 - Usercases til spillet.  
