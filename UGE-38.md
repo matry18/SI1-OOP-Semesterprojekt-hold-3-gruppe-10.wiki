@@ -51,11 +51,10 @@ Tidspunkt: kl. 16-17
 ### Ændring!  
 Vi besluttede at flytte fredagspunkterne til et torsdagsmøde, efter dagens undervisning. Dette har medført en ændring i forberedelse og dagsorden.
 ### Forberedelse:  
-- Hvert gruppemedlem forbereder 3 usercases til spillet.  
+- Intet, da usercases udsættes til tirsdag.  
 ### Dagsorden:  
-- Usercases til spillet.  
 - Udarbejdelse af vejlederaftale (tager udgangspunkt i vejlederaftale fra Black Board).  
-- Opsamling på materiale, format, Github og skabelon til Jeppe.  
-Tilstede:  
+Tilstede: Patrick, Benjamin, Sebastian og Mathias. Anders er ikke tilstede.  
 Referat:  
-  
+- Vi fik opdateret vores skabelon for vores ugelog, som fremadrettet bruges.  
+- Vi udarbejdede første udkast til en vejlederaftale. Aftalen samt referater, mødeindkaldelse m.m. vil blive sendt til Jeppe af Anders.
