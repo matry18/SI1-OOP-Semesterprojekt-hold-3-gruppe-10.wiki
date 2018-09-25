@@ -37,8 +37,10 @@ Vi startede ud med at snakke omkring hvad vi skulle gennemgå i mødet, vi fandt
 ### Tidspunkt: 10:0-12:00            
 ### Tilstede:             
 
-## Forberedelse: Gruppemedlemmerne skal stille sig selv de 5 hvorfor-spørgsmål, og skrive et udkast til en problemstilling.  
+## Forberedelse:
+Gruppemedlemmerne skal stille sig selv de 5 hvorfor-spørgsmål, og skrive et udkast til en problemstilling.  
 
-## Dagsorden: Revidering af visionspapir, samt fremvisning af problemstillinger, hvorefter vi skal finde en samlet problemformulering.   
+## Dagsorden:
+Revidering af visionspapir, samt fremvisning af problemstillinger, hvorefter vi skal finde en samlet problemformulering.   
   
 ## Referat:  
