@@ -3,7 +3,7 @@ Uge 39
 # Tirsdag - Projektarbejde  
 ### Sted: Ø29-507-2             
 ### Tidspunkt: 10.00       
-### Tilstede:         
+### Tilstede: Sebastian, Patrick, Benjamin, Anders og Mathias           
 
 ## Forberedelse:  
 - Hvert gruppemedlem forbereder 3 usercases til spillet.  
@@ -19,16 +19,17 @@ Vi var hurtigt oppe omkring kalenderinvitation. Vi gennemgik hinandens usercases
   
 # Tirsdag - Vejledermøde  
 
-### Sted:            
-### Tidspunkt:        
-### Tilstede:         
-
+### Sted: Ø29-507-2           
+### Tidspunkt: 12:30 - 13:15       
+### Tilstede: Anders, Patrick, Sebastian, Mathias og Benjamin (Jeppe)           
+  
 ## Forberedelse:     
 
 ## Dagsorden:  
 - Usercases  
 - Problemformulering  
 ## Referat:  
+Vi startede ud med at snakke omkring hvad vi skulle gennemgå i mødet, vi fandt ud af at vi skulle sende på en anden mail jep@mmmi.sdu.dk, vi gennemgik vejlederaftale, da vores vejleder ikke havde modtaget den da mail var forkert før hen.   Vejlederen ville gerne have dagsorden fredagen før mødet for at få mulighed for at gennemgå materialet og finde ud af spørgsmål til mødet, skulle det henne at vi finder flere punkter til mødet, er det muligt at skrive det på dagen før mødet. Vi var indeover samarbejdsaftale og team roller for at runde af på sidste møde. Vi snakkede omkring det med at roller kunne have nogle faste roller eller skrive dem lidt fra. Vi gennemgik vores process gennem usercases og fortalte omkring vores fælleskrav og hvad vi var kommet frem til i vores usercase, som vi var enige i. Vi snakkede omkring problemformulering, vi var inde på det helt basale at vores problem var at vi skulle lave et spil til vores eksamen, som snakkede vi omkring de værdier vi ville ligge ind i vores problem. Ville vi gøre spillet sjovt, syntes vi at der var for lidt world of zul spil, vi snakkede omkring generale problemstillinger f.eks. at måske børn ikke er så gode til at læse. Vi skulle finde ud af vores motivation til at lave dette spil. I forhold til at vi nu har fået den opgave vi har, hvad er så årsagen til at vi laver netop denne måde på projekt, hvor får vi netop vores inspiration, vi er inde på at vores fælleskrav er middel til vores mål, vi skal have fundet vores mål og hvad vi vil med målet. Vi var inde over at vores problemstilling er at aflevere opgaven, men hvordan det ville være nemmere at finde et problem hvis det ikke var er spil. Vi snakkede omkring de 5 hvorfor spørgsmål, så man kan komme dybere ind i vores problemstilling. Vi har haft processen omkring hvorfor vi har valgt dette middel, så vi skal lidt tilbage i arbejdet og få samlet en problemstilling. Vi var inde omkring visionpapir, som er måde at fange en omkring vores projekt, det kunne være f.eks. som ved et spil i steam, hvor det er for at fortælle omkring hvad der sker i spillet og hvorfor netop dette ville være godt at spille for en bruger. Vi var inde omkring evaluering af de vejldermøder vi har, men også vores møder generalt om hvor enige var omkring det vi lavede og hvad vi har snakket om.             
   
 # Fredag - Projektarbejde  
 
