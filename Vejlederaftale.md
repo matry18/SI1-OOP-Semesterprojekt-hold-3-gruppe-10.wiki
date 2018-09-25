@@ -6,7 +6,7 @@ stk. 3 Det er gruppens ansvar at udpege en referent, der tager noter til mødern
 §2 Møder  
 stk. 1 Møder finder sted ugentligt efter fast aftale.  
 stk. 2 Det forventes at vejleder og alle medlemmer, så vidt muligt, møder op.  
-stk. 3 Dagsordenen for vejledermøderne er fremsendt senest aftenen før selve mødet.  
+stk. 3 Dagsordenen for vejledermøderne er fremsendt senest fredag inden mødet (tirsdag). Småjusteringer til dagsordenen kan fremsendes senest mandag aften.  
 stk. 4 Vi forventer at få minimum 45 min. med vejleder.  
 
 §3 Skriftlige oplæg  
