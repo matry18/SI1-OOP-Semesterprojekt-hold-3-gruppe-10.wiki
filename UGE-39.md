@@ -41,6 +41,6 @@ Vi startede ud med at snakke omkring hvad vi skulle gennemgå i mødet, vi fandt
 Gruppemedlemmerne skal stille sig selv de 5 hvorfor-spørgsmål, og skrive et udkast til en problemstilling.  
 
 ## Dagsorden:
-Revidering af visionspapir, samt fremvisning af problemstillinger, hvorefter vi skal finde en samlet problemformulering.   
+Revidering af visionspapir, samt fremvisning af problemstillinger, hvorefter vi skal finde en samlet problemformulering. Hvordan evaluering af vejledermøder og generale møder skal foregå/formalia.    
   
 ## Referat:  
