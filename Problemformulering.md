@@ -32,4 +32,4 @@ Vi vil lave et spil baseret på grundkoden af WOZ, som skal får spilleren til a
   
 # Fælles
 * Det centrale problem: semesterprojektet risikerer at være demotiverende, hvilket medfører mindsket indlæringen af de faglige mål for kurset og større frafald på studiet.  
-* Problemformulering: Kan vi skabe et produkt, der højner motivationen i semesterprojektarbejdet og dermed mindsker frafaldsprocenten?
+* Problemformulering: Kan vi skabe et produkt, der højner motivationen i semesterprojektarbejdet og dermed højner indlæringen af det faglige materiale i kurset og mindsker frafaldsprocenten?
