@@ -35,7 +35,7 @@ Vi startede ud med at snakke omkring hvad vi skulle gennemgå i mødet, vi fandt
 
 ### Sted: Ø22-508-1               
 ### Tidspunkt: 10:0-12:00            
-### Tilstede:             
+### Tilstede: Patrick, Sebastian, Benjamin og Mathias. Anders er ikke mødt op.            
 
 ## Forberedelse:
 Gruppemedlemmerne skal stille sig selv de 5 hvorfor-spørgsmål, og skrive et udkast til en problemstilling.  
@@ -44,3 +44,4 @@ Gruppemedlemmerne skal stille sig selv de 5 hvorfor-spørgsmål, og skrive et ud
 Revidering af visionspapir, samt fremvisning af problemstillinger, hvorefter vi skal finde en samlet problemformulering. Hvordan evaluering af vejledermøder og generale møder skal foregå/formalia.    
   
 ## Referat:  
+Vi gennemgik oplægget til visionspapiret og valgte at gå videre med en lidt længere version, samt en forkortet version. Til næste vejledermøde vil vi gerne have feed back på begge versioner - den korte og den lange.  
