@@ -35,7 +35,8 @@ Vi startede ud med at snakke omkring hvad vi skulle gennemgå i mødet, vi fandt
 
 ### Sted: Ø22-508-1               
 ### Tidspunkt: 10:0-12:00            
-### Tilstede: Patrick, Sebastian, Benjamin og Mathias. Anders er ikke mødt op.            
+### Tilstede:  
+Patrick, Sebastian, Benjamin og Mathias. Anders er ikke mødt op.            
 
 ## Forberedelse:
 Gruppemedlemmerne skal stille sig selv de 5 hvorfor-spørgsmål, og skrive et udkast til en problemstilling.  
