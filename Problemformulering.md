@@ -21,7 +21,7 @@ For at kunne arbejde med processer og lære noget, er vi nødt til at ville noge
 Hvorfor er det vigtigt med kreativitet i et projekt.
 For at kunne arbejde med projektet og lære noget har vi været kreative ved at tage to koncepter og sat sammen til et projekt.
 
-#Sebastian  
+# Sebastian  
 Vi vil lave et spil baseret på grundkoden af World of Zuul, som skal hjælpe børn og unge til at se alternative løsningerne til de problemer, som de står over for.  
   
 Vi vil lave et spil baseret på grundkoen af WOZ, som skal får spilleren til at overveje sine muligheder, samt styrke deres sandsynlighedsregning.  
