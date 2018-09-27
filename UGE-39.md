@@ -34,7 +34,7 @@ Vi startede ud med at snakke omkring hvad vi skulle gennemgå i mødet, vi fandt
 # Torsdag - Projektarbejde  
 
 ### Sted: Ø22-508-1               
-### Tidspunkt: 10:0-12:00            
+### Tidspunkt: 10:00-12:00            
 ### Tilstede:  
 Patrick, Sebastian, Benjamin og Mathias. Anders er ikke mødt op.            
 
@@ -46,3 +46,10 @@ Revidering af visionspapir, samt fremvisning af problemstillinger, hvorefter vi 
   
 ## Referat:  
 Vi gennemgik oplægget til visionspapiret og valgte at gå videre med en lidt længere version, samt en forkortet version. Til næste vejledermøde vil vi gerne have feed back på begge versioner - den korte og den lange.  
+Vi gav hver vores bud på et centralt projekt og problemformulering. Herefter udarbejdede vi i fællesskab et centralt problem og første udkast til en fælles problemformulering. Vi er bevidste om, at det er et første udkast og vi forventer løbend rettelser.  
+Vi evaluerede dagens møde, på følgene parametre:  
+1) produktivitet 4.5  
+2) fysiske rammer 2.0  
+3) fremmøde 2.75  
+4) teknologi 5.0  
+5) motivation 3.5  
