@@ -28,7 +28,7 @@ Hvordan får vi projektarbejde til at være læring, motiverende og sjov, samtid
 # Sebastian  
 Vi vil lave et spil baseret på grundkoden af World of Zuul, som skal hjælpe børn og unge til at se alternative løsningerne til de problemer, som de står over for.  
   
-Vi vil lave et spil baseret på grundkoen af WOZ, som skal får spilleren til at overveje sine muligheder, samt styrke deres sandsynlighedsregning.  
+Vi vil lave et spil baseret på grundkoden af WOZ, som skal får spilleren til at overveje sine muligheder, samt styrke deres sandsynlighedsregning.  
   
 
 
