@@ -19,13 +19,16 @@ For at holde fast i læringen og for at processen af at lave projekt var noget v
 Hvorfor er det vigtigt at ville arbejde med projektet
 For at kunne arbejde med processer og lære noget, er vi nødt til at ville noget med projektet og for at skabe noget kreativt.
 Hvorfor er det vigtigt med kreativitet i et projekt.
-For at kunne arbejde med projektet og lære noget har vi været kreative ved at tage to koncepter og sat sammen til et projekt.
+For at kunne arbejde med projektet og lære noget har vi været kreative ved at tage to koncepter og sat sammen til et projekt.  
+  
+### Problemstilling
+Hvordan får vi projektarbejde til at være læring, motiverende og sjov, samtidig med at et spil er det samme.
+
 
 # Sebastian  
 Vi vil lave et spil baseret på grundkoden af World of Zuul, som skal hjælpe børn og unge til at se alternative løsningerne til de problemer, som de står over for.  
   
 Vi vil lave et spil baseret på grundkoen af WOZ, som skal får spilleren til at overveje sine muligheder, samt styrke deres sandsynlighedsregning.  
   
-### Problemstilling
-Hvordan får vi projektarbejde til at være læring, motiverende og sjov, samtidig med at et spil er det samme.
+
 
