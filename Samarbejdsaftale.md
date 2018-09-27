@@ -28,7 +28,7 @@ stk.4 Der skal laves dagsorden til alle vejledermøder.
 stk. 1 Tidsplan skal opdateres, revurderes og evalueres tirsdag eftermiddag, hvorefter den uploades til GitHub.  
 stk. 2 Der skal være en sekretær til vejledermøderne. Denne arbejdsopgave skiftes gruppemedlemmerne til. Skulle vedkommende være forhindret i at varetage opgaven, kan rotationsordningens ændres efter individuel aftale.  
   
-Overordnet om samarbejdsaftalen  
+# Overordnet om samarbejdsaftalen  
 Samarbejdsaftalen er et af gruppens vigtigste dokumenter. Den har primært to formål:  
 1.	Den initierer en tilbundsgående diskussion om hvordan gruppen skal samarbejde.   
 2.	Den fastholder aftaler så det er muligt at vende tilbage til dem senere.  
