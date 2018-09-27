@@ -31,5 +31,5 @@ Vi vil lave et spil baseret på grundkoden af World of Zuul, som skal hjælpe b�
 Vi vil lave et spil baseret på grundkoden af WOZ, som skal får spilleren til at overveje sine muligheder, samt styrke deres sandsynlighedsregning.  
   
 # Fælles
-* Problemet: semesterprojektet risikerer at være demotiverende, hvilket medfører større frafald og mindsker indlæringen.  
-* 
+* Det centrale problem: semesterprojektet risikerer at være demotiverende, hvilket medfører mindsket indlæringen af de faglige mål for kurset og større frafald på studiet.  
+* Problemformulering: Kan vi skabe et produkt, der højner motivationen i semesterprojektarbejdet og dermed mindsker frafaldsprocenten?
