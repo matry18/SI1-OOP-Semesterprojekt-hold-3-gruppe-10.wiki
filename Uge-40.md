@@ -14,6 +14,12 @@
 Vi lagde ud med projektgrundlaget, og brugte skabelonen til at opstille det. Vi besluttede at tegne et udkast til forside. Vi valgte at bruge et billede fra The World of Munchkin, som vores forsidebillede.  
 Efter vejledermødet, tog vi en tur rundt på campus, for at kigge på forskellige posters til inspiration. Efter vi kom tilbage, delte vi os op, så 2 af os arbejdede med poster og 2 med projektgrundlaget.  
   
+Produktivitet: 4.25  
+Motivation: 4 
+Teknologi: 5
+Fysiske rammer: 4.5  
+Fremmøde: 3.5     
+  
 # Tirsdag - Vejledermøde  
 
 ### Sted: Ø29-507-2            
@@ -34,15 +40,3 @@ Produktivitet: 4.75
 Motivation: 5  
 Teknologi: 5  
 Brugbarhed: 4.25  
-  
-# Fredag - Projektarbejde  
-
-### Sted:               
-### Tidspunkt:            
-### Tilstede:             
-
-## Forberedelse:  
-
-## Dagsorden:  
-  
-## Referat:  
