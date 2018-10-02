@@ -16,4 +16,8 @@ Projektgrundlag (problemanalyse) præsenteres som poster på postersession på v
 
 Posteren præsenterer hovedpunkter fra projektgrundlaget. Posteren udarbejdes i A0 format. 
 Posteren kan udarbejdes vha. vedhæftede powerpoint-skabelon og printes vha. A0 printer. 
-Posteren afleveres også digitalt her. 
+Posteren afleveres også digitalt her.  
+Indkaldelse til postersession med midtvejsevaluering 
+på vejlederholdene
+tirsdag den 9. oktober
+https://docs.google.com/document/d/1ACPSpNs7_tvkrQjHlDDacesi4QMZ-zudxqrrsiNILMQ/edit
