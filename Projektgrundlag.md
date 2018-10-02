@@ -11,6 +11,7 @@ Problemformuleringen omfatter en sproglig formulering af problemstillingen, selv
 Metodeafsnittet beskriver de metoder der skal benyttes for at besvare spørgsmålene og løse  opgaverne.
 
 Tidsplanen skal omfatte det resterende projektforløb.  
+https://docs.google.com/document/d/1tb0jc4x3bj8O12erUNFfZy8UKCRKOdm73URwmUNbEsk/edit?usp=sharing
 ### Poster til postersession  
 Projektgrundlag (problemanalyse) præsenteres som poster på postersession på vejlederhold. Gruppen modtager feedback fra medstuderende og vejleder. Feedbacken bruges til forbedring af projektgrundlaget inden aflevering.
 
