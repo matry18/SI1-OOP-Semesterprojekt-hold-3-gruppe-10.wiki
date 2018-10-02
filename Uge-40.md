@@ -17,7 +17,7 @@ Vi lagde ud med projektgrundlaget, og brugte skabelonen til at opstille det. Vi 
 
 ### Sted: Ø29-507-2            
 ### Tidspunkt: 12.30-13.15         
-### Tilstede:         
+### Tilstede: Anders, Benjamin, Mathias og Sebastian        
 
 ## Forberedelse:     
 
@@ -26,6 +26,7 @@ Vi lagde ud med projektgrundlaget, og brugte skabelonen til at opstille det. Vi 
 - Feed back på problemformulering  
 - Mødeevaluering  
 ## Referat:  
+  
   
 # Fredag - Projektarbejde  
 
