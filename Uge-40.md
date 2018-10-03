@@ -15,8 +15,8 @@ Vi lagde ud med projektgrundlaget, og brugte skabelonen til at opstille det. Vi 
 Efter vejledermødet, tog vi en tur rundt på campus, for at kigge på forskellige posters til inspiration. Efter vi kom tilbage, delte vi os op, så 2 af os arbejdede med poster og 2 med projektgrundlaget.  
   
 Produktivitet: 4.25  
-Motivation: 4 
-Teknologi: 5
+Motivation: 4  
+Teknologi: 5  
 Fysiske rammer: 4.5  
 Fremmøde: 3.5     
   
