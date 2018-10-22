@@ -2,7 +2,7 @@ Titel - Uge 43
   
 # Tirsdag - Projektarbejde  
 ### Sted: Ø29-507-2              
-### Tidspunkt:        
+### Tidspunkt: 09:00        
 ### Tilstede:         
 
 ## Forberedelse:  
