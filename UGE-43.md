@@ -7,10 +7,13 @@ Titel - Uge 43
 
 ## Forberedelse:  
 - Gennemlæs feed back på projektgrundlaget (er postet på Discord).  
+- Mathias medbringer Munchkin.  
 
 ## Dagsorden:  
 - Gennemgå kildekoden til WOZ sammen som gruppe.  
 - Gennemgå feed back fra Jeppe på gruppens projektgrundlag.  
+- Spille Munchkin.  
+- Evt. idégenerere på monstre, forbindelser, udstyr m.m.  
 
 ## Referat:  
   
@@ -23,7 +26,8 @@ Titel - Uge 43
 ## Forberedelse:     
 
 ## Dagsorden:  
-- Uddybende feed back på projektgrundlaget, især metodeafsnittet og problemformuleringen.
+- Uddybende feed back på projektgrundlaget, især metodeafsnittet og problemformuleringen.  
+- Hvad er næste skridt i projektet og hvad er næste milepæl?  
   
 ## Referat:  
   
