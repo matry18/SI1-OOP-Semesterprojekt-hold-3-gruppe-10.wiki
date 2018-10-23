@@ -16,6 +16,7 @@ Titel - Uge 43
 - Evt. idégenerere på monstre, forbindelser, udstyr m.m.  
 
 ## Referat:  
+Vi havde nogle problemer med at fine lokale, så arbejdet startede først kl. 9:30. Vi lagde ud med at tage vores projektgrundlag til revidering, ved brug af den feedback vi har fået. Vi måtte afslutte dette emne, da vores forståelse af feedbacken skulle uddybes. Derfor gik vi videre med at få kigget på source koden til World of Zul. Her støtte vi på Hashmaps, som vi ikke kendte i forvejen, og derfor brugte vi 15 min. på at se en video med det. Herefter spillede vi Munchkin (kort spillet).  
   
 # Tirsdag - Vejledermøde  
 
