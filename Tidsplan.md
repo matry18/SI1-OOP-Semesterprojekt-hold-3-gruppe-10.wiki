@@ -1,3 +1,4 @@
+Link til Google Sheets for tidsplan: https://docs.google.com/spreadsheets/d/1wn9iuXzkG-pnUI_7iPKLybdbui1HVYi5s9bLVyTZWfQ/edit?usp=sharing  
 ## Oktober
 9. præsentation af projektgrundlag, samt aflevering af projektgrundlag som dokument på e-learn
 
