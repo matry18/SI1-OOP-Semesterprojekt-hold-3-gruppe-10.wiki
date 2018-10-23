@@ -16,13 +16,13 @@ Titel - Uge 43
 - Evt. idégenerere på monstre, forbindelser, udstyr m.m.  
 
 ## Referat:  
-Vi havde nogle problemer med at fine lokale, så arbejdet startede først kl. 9:30. Vi lagde ud med at tage vores projektgrundlag til revidering, ved brug af den feedback vi har fået. Vi måtte afslutte dette emne, da vores forståelse af feedbacken skulle uddybes. Derfor gik vi videre med at få kigget på source koden til World of Zul. Her støtte vi på Hashmaps, som vi ikke kendte i forvejen, og derfor brugte vi 15 min. på at se en video med det. Herefter spillede vi Munchkin (kort spillet).  
+Vi havde nogle problemer med at finde lokale, så arbejdet startede først kl. 9:30. Vi lagde ud med at tage vores projektgrundlag til revidering, ved brug af den feedback vi har fået. Vi måtte afslutte dette emne, da vores forståelse af feedbacken skulle uddybes. Derfor gik vi videre med at få kigget på source koden til World of Zul. Her støtte vi på Hashmaps, som vi ikke kendte i forvejen, og derfor brugte vi 15 min. på at se en video med det. Herefter spillede vi Munchkin (kort spillet).  
   
 # Tirsdag - Vejledermøde  
 
 ### Sted: Ø29-507-2           
 ### Tidspunkt: 12.30       
-### Tilstede:         
+### Tilstede: Benjamin, Mathias, Patrick og Sebastian          
 
 ## Forberedelse:     
 
@@ -31,6 +31,14 @@ Vi havde nogle problemer med at fine lokale, så arbejdet startede først kl. 9:
 - Hvad er næste skridt i projektet og hvad er næste milepæl?  
   
 ## Referat:  
+Vi startede med at snakke, om det vi fandt ud af ved at kigge på koden. Man kan godt tænke abstrakt i stedet for at låse sin tankegang fast i et setup (det her var i forbindelse med WoZ layout). Herefter gik vi videre med feedback på vores projektgrundlag. Underspørgsmål er spørgsmål vi skal søge og besvare, for at kunne svare på det oprindelige spørgsmål. Hovedspørgsmål skal drive vores arbejde og aktiviteter, ikke for tyndt til, at der er flere svarmuligheder. Det skal tilpasses til, at vi gerne vil lave et spil baseret på tabletop genren, som skal fange unges interesse. Vi skal finde en måde at undersøge, om vi har løst vores hovedspørgsmål. Kan man lave et tema, som kan fange flere generationers interesse. Vi skal prøve at afdække hvilke problemstillinger vi står overfår (hvorvidt det er konstruktion; Kan vi bygge et spil?, eller teoretisk; Er det sjovt?). **Husk at dokumenter ændringer i projektgrundlaget (hvad, hvorfor, hvilken effekt), samt ALLE andre ændringer i vores projektforløb, så vi kan gå tilbage senere, og se hvad vi har ændret.**  
+          
+METODEAFSNIT:   
+Konstruktions metode: Vi har ikke et tabletop spil, som kan besvare vores hovedspørgsmål, kan vi bygge et?  
+Undersøgelses metode: Vi kan bruge den her til at finde ud af, om der kommer mere engagement for samvær.    
+  
+Hvad er næste skridt?
+Tidsplan kan være mere præcis, mht. hvad vi regner med at nå de til og på de forskellige dage. F. eks. når der er en uge tilbage, skal vi være færdige med 1. itteration. Dette handler mest om, hvornår **vil** vi gerne være færdige med de forskellige dele af spillet, ikke hvornår vi **skal**. Vi kan starte med de forskellige faser af spillet, ikke nødvendigvis en tidsplan, som passer til faserne, da den kan indrettes efter.    
   
 # Fredag - Projektarbejde  
 
