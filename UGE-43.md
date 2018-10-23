@@ -3,7 +3,7 @@ Titel - Uge 43
 # Tirsdag - Projektarbejde  
 ### Sted: Ø29-507-2              
 ### Tidspunkt: 09:00        
-### Tilstede:         
+### Tilstede: Mathias, Patrick, Sebastian og Benjamin        
 
 ## Forberedelse:  
 - Gennemlæs feed back på projektgrundlaget (er postet på Discord).  
