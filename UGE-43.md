@@ -16,7 +16,13 @@ Titel - Uge 43
 - Evt. idégenerere på monstre, forbindelser, udstyr m.m.  
 
 ## Referat:  
-Vi havde nogle problemer med at finde lokale, så arbejdet startede først kl. 9:30. Vi lagde ud med at tage vores projektgrundlag til revidering, ved brug af den feedback vi har fået. Vi måtte afslutte dette emne, da vores forståelse af feedbacken skulle uddybes. Derfor gik vi videre med at få kigget på source koden til World of Zul. Her støtte vi på Hashmaps, som vi ikke kendte i forvejen, og derfor brugte vi 15 min. på at se en video med det. Herefter spillede vi Munchkin (kort spillet).  
+Vi havde nogle problemer med at finde lokale, så arbejdet startede først kl. 9:30. Vi lagde ud med at tage vores projektgrundlag til revidering, ved brug af den feedback vi har fået. Vi måtte afslutte dette emne, da vores forståelse af feedbacken skulle uddybes. Derfor gik vi videre med at få kigget på source koden til World of Zul. Her støtte vi på Hashmaps, som vi ikke kendte i forvejen, og derfor brugte vi 15 min. på at se en video med det. Herefter spillede vi Munchkin (kort spillet). Efter vejledermødet, gik vi i gang med problemformuleringen og underspørgsmål med henblik på den feedback vi fik. Vi besluttede at ændre vore hovedspørgsmål, så der kom fokus på tabletopspil, da det førhen kunne blive besvaret på mange andre måder end den hensigtsmæssige. Derved ændrede vi også underspørgsmålene, så disse ligeledes blev tiplasset til fokus på tabletopspillet. Disse ændringer på underspørgsmålene kan ses som noter i vores google docs dokument. derfor ændrede vi også vores problemformulering så den passer til vores hovedspørgsmål. Herefter gik vi videre til at rette vores metodeafsnit: Vi har tilføjet nogle metoder, som har mere fokus på, hvordan vi skal klare opgaven fra nu af. Vi valgte at lave vores udvidede tidsplan, med mere specifikke mål, i et spreadsheet, som kan findes i vores github (under tidsplan).    
+  
+Fremmøde: 4  
+Fysiske rammer: 4,75  
+Teknologi: 4,5  
+Motivation: 4,25  
+Produktivitet: 4,25    
   
 # Tirsdag - Vejledermøde  
 
@@ -39,15 +45,20 @@ Undersøgelses metode: Vi kan bruge den her til at finde ud af, om der kommer me
   
 Hvad er næste skridt?
 Tidsplan kan være mere præcis, mht. hvad vi regner med at nå de til og på de forskellige dage. F. eks. når der er en uge tilbage, skal vi være færdige med 1. itteration. Dette handler mest om, hvornår **vil** vi gerne være færdige med de forskellige dele af spillet, ikke hvornår vi **skal**. Vi kan starte med de forskellige faser af spillet, ikke nødvendigvis en tidsplan, som passer til faserne, da den kan indrettes efter.    
-  
-# Fredag - Projektarbejde  
+      
+Teknologi: 5  
+Feedback: 4,25  
+Produktivitet: 4,25      
+Ordstyring: 4,66  
+    
+# Onsdag - Projektarbejde  
 
 ### Sted:               
-### Tidspunkt:            
+### Tidspunkt: 10:50 foran Kobbertrappen          
 ### Tilstede:             
 
 ## Forberedelse:  
 
-## Dagsorden:  
+## Dagsorden: Kode til rummene, evt. idegenerering på elementer.  
   
 ## Referat:  
