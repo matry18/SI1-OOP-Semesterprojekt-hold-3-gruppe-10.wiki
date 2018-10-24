@@ -53,12 +53,13 @@ Ordstyring: 4,66
     
 # Onsdag - Projektarbejde  
 
-### Sted:               
+### Sted: 1.104 TEK-bygningen              
 ### Tidspunkt: 10:50 foran Kobbertrappen          
-### Tilstede:             
+### Tilstede: Benjamin, Mathias, Patrick og Sebastian            
 
-## Forberedelse:  
+## Forberedelse:   
 
 ## Dagsorden: Kode til rummene, evt. idegenerering på elementer.  
   
 ## Referat:  
+Vi lagde ud med at kigge på vores spils rum-layout, som kan findes i vores Github under siden: Excel ark med visuel oversigt over rum i WOM. Efter vores første udkast til et tutorial sted, splittede vi op, så nogle arbejdede på at modificere rummene fra World of Zul, til hvordan vi gerne vil have dem, Mens andre designede videre på layoutet. Vi ændrede vores første ide om curses, da de originalt skulle give, det der svarer til et dungeon card i kortspillet, nu giver de en dårlig treasure, i forhold til andre treasures. Vi nåede dagsordenen i dag, samt vi fik lavet størstedelen af layoutet for vores spil.  
