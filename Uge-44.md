@@ -22,7 +22,7 @@ Arbejde med kode til rum for 30 monstre, 10 forbandelser, samt revidering af tid
 ## Forberedelse:     
 
 ## Dagsorden:  
-Jeppe præsenteres for vores rum-layout i spillet og vores tidsplan, hvorefter vi skal snakke om tidsplanen er realistisk.   
+Jeppe præsenteres for vores rum-layout i spillet og vores tidsplan, hvorefter vi skal snakke om; er tidsplanen realistisk.   
 ## Referat:  
   
 # Fredag - Projektarbejde  
