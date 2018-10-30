@@ -3,16 +3,17 @@ Gruppelog: Forslag til skabelon
 Titel - Uge 44  
   
 # Tirsdag - Projektarbejde  
-### Sted:              
+### Sted: Hjemmearbejde + Ø27-602-2              
 ### Tidspunkt: 10:00         
-### Tilstede:         
+### Tilstede: Sebastian og Patrick        
 
 ## Forberedelse:  
 
 ## Dagsorden:  
 Arbejde med kode til rum for 30 monstre, 10 forbandelser, samt revidering af tidsplan.  
 ## Referat:  
-  
+Hjemmefra blev der kigget på klasserne Monster og Curse, hvor Monster-klassen nåede at blive lavet mere eller mindre færdig (monstre har navn, level, description, bad stuff og er tilknyttet et rum).  
+Efter vejledermødet blev der lavet en opstart på back-loggen. Den kan findes inde på vores GitHub.
 # Tirsdag - Vejledermøde  
 
 ### Sted: Ø27-602-2            
