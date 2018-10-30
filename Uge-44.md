@@ -15,9 +15,9 @@ Arbejde med kode til rum for 30 monstre, 10 forbandelser, samt revidering af tid
   
 # Tirsdag - Vejledermøde  
 
-### Sted:            
+### Sted: Ø27-602-2            
 ### Tidspunkt: 12:30         
-### Tilstede:         
+### Tilstede: Sebastian og Patrick        
 
 ## Forberedelse:     
 
