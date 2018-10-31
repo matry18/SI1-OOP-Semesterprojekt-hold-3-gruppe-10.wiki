@@ -38,7 +38,7 @@ Vigtigt at anerkende bugs og skrive dem ned, hvis vi ikke kan løse dem, så vi 
 ## Dagsorden:  
 Gennemgang af backlog/to do. Revidering af tidsplan. 40 rum skal være kodet ind.    
 ## Referat:  
-  
+Vi lagde ud med at gennemgå gårsdagens møde. Herunder gik vi mere i dybden med, hvad en backlog er. Så splittede vi os op i tre, hvor to personer gik sammen om at finde på monstre og curses til de sidste rum, én oprettede alle rummene og forbandt dem sammen i koden og én kodede på forskellige klasser (Monster, Item og Weapon). Derefter blev der kigget på at få generelle beskrivelser til at passe med hvert rum, samtidig med at nogle andre begyndte på opstarten af rapporten.  
   
 # Fredag - Projektarbejde  
 
