@@ -1,5 +1,3 @@
-Gruppelog: Forslag til skabelon
-  
 Titel - Uge 44  
   
 # Tirsdag - Projektarbejde  
@@ -29,6 +27,19 @@ Snakkede om, hvorvidt vi følger tidsplanen, og hvordan det generelt går med at
 Så snakkedes der om, hvorvidt tidsplanen er realistisk. Tidsplanen er meget konceptuel. Den skal være mere konkret. (Ikke bare at vi skal nå winning-condition, men hvad indgår i winning-condition? Hvordan er det færdigudviklet? Hvad skal implementeres? Lose-condition?) Ellers virker den fin nok.   
 Jeppe spurgte ind til test. Hvordan har vi tænkt at teste de forskellige dele af spillet. Hvis man f.eks. skal teste et rum dybt inde, kan man springe de andre rum over? Opbyg spillet således at kort er nemme at give til spilleren, så man kan teste forskellige kombinationer. Evt. AI der selv kan spille nogle dele igennem for os. Hvis der er noget der fungerer, må vi også gerne sende det til Jeppe, så han kan se og teste det.  
 Vigtigt at anerkende bugs og skrive dem ned, hvis vi ikke kan løse dem, så vi indikerer at vi kender til dem, men har valgt ikke at fikse dem.  
+  
+# Tirsdag - Projektarbejde  
+### Sted:               
+### Tidspunkt: 11:00         
+### Tilstede: Benjamin, Mathias, Patrick og Sebastian        
+
+## Forberedelse:  
+
+## Dagsorden:  
+Gennemgang af backlog/to do. Revidering af tidsplan. 40 rum skal være kodet ind.    
+## Referat:  
+  
+  
 # Fredag - Projektarbejde  
 
 ### Sted:               
