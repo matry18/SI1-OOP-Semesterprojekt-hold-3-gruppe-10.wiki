@@ -42,12 +42,13 @@ Vi lagde ud med at gennemgå gårsdagens møde. Herunder gik vi mere i dybden me
   
 # Fredag - Projektarbejde  
 
-### Sted:               
-### Tidspunkt:            
-### Tilstede:             
+### Sted: Ø29-507-2              
+### Tidspunkt: 09:00           
+### Tilstede: Anders, Benjamin, Mathias, Sebastian og Patrick            
 
 ## Forberedelse:  
 
 ## Dagsorden:  
   
 ## Referat:  
+Benjamin fremviste en præsentation af GitHub. Gennemgang af dagsordenen. Opdeling, nogle arbejdede med curse- og nogle med monster-rum. Så mergede vi det sammen og testede lidt
