@@ -16,7 +16,9 @@ Programmering iforhold til tidsplanen. Snakke omkring projektrapport og arbejdsf
 - Efter lidt par-kodning stoppede Mathias og begynde at beskrive de items, der skal bruges i spillet.
 - Sebastian og Benjamin gik sammen om projektrapporten. Der blev opsat formalia med punkter.	
 - Mathias fik færdigbeskrevet items. Og fortsatte med negative modifiers (curses), som påvirkede items. Patrick committede item-branch og derefter testede det igennem. Sebastian og Benjamin oprettede en battle-branch, med fight og flee-function. Vi forsøgte at pushe en ny udgave af branchen item-character, hvilke voldte problemer, så Mathias og Patrick gennemgik manuelt koden og rettede til, indtil den ønskede kode kunne uploades til GutHub.
-- Rettelse items kobles til rum, i stedet for monstre.
+- Rettelse items kobles til rum, i stedet for monstre.  
+- Der blev merget item-branch og fight/flee-branch.  
+- Benjamin arbejder måske videre med flee-funktion der hjemme. Mathias arbejder måske videre med item til monstre-funktion.  
 # Tirsdag - Vejledermøde  
 
 ### Sted: Ø29-507-2             
@@ -43,15 +45,21 @@ Alle krav behøver ikke at være opfyldt til 1. iteration, men kan implementeres
 En disponering blev præsenteret. Test kan ligge efter afleveringen af koden og inden afleveringen af rapporten. I rapporten ligger der en masse af test-arbejde og arbejde med videreudvikling af spillet.
 Foreløbig dato for eksamen er 22. januar, men det er et STORT HVIS!!!  
 Formålet med faget er at skrive en rapport over, hvordan det er at lave en spil.  
+5-O på:  
+Produktivitet: 5  
+Teknik: 3,25  
+Motivation: 3,75  
+Fremmøde: 4,25  
+Fysisk ramme: 5  
 
-# Fredag - Projektarbejde  
+# Torsdag - Projektarbejde  
 
-### Sted:               
-### Tidspunkt:            
+### Sted: Ø28-508a-2                
+### Tidspunkt: 09.00             
 ### Tilstede:             
 
 ## Forberedelse:  
 
 ## Dagsorden:  
-  
+- Projektrapport (3 personer) og programmering (2 personer).    
 ## Referat:  
