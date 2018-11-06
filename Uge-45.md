@@ -19,6 +19,12 @@ Programmering iforhold til tidsplanen. Snakke omkring projektrapport og arbejdsf
 - Rettelse items kobles til rum, i stedet for monstre.  
 - Der blev merget item-branch og fight/flee-branch.  
 - Benjamin arbejder måske videre med flee-funktion der hjemme. Mathias arbejder måske videre med item til monstre-funktion.  
+5-O på:  
+Produktivitet: 5  
+Teknik: 3,25  
+Motivation: 3,75  
+Fremmøde: 4,25  
+Fysisk ramme: 5  
 # Tirsdag - Vejledermøde  
 
 ### Sted: Ø29-507-2             
@@ -45,12 +51,10 @@ Alle krav behøver ikke at være opfyldt til 1. iteration, men kan implementeres
 En disponering blev præsenteret. Test kan ligge efter afleveringen af koden og inden afleveringen af rapporten. I rapporten ligger der en masse af test-arbejde og arbejde med videreudvikling af spillet.
 Foreløbig dato for eksamen er 22. januar, men det er et STORT HVIS!!!  
 Formålet med faget er at skrive en rapport over, hvordan det er at lave en spil.  
-5-O på:  
-Produktivitet: 5  
-Teknik: 3,25  
-Motivation: 3,75  
-Fremmøde: 4,25  
-Fysisk ramme: 5  
+Teknologi: 5  
+Feedback: 4,25  
+Produktivitet: 4,75  
+Ordstyring: 4,75  
 
 # Torsdag - Projektarbejde  
 
