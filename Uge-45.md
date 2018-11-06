@@ -11,7 +11,10 @@ Programmering iforhold til tidsplanen. Snakke omkring projektrapport og arbejdsf
 - Oprette forbindelser mellem monstre og items de giver, når man vinder i kamp.  
 - Oprettelse af kamp-mulighed og flygtemulighed (heriblandt importering af en Random Number Geneator forkortet RNG).  
 ## Referat:  
- 
+ - Folk kom dryppende frem til kl. 10.15, selvom mødetidspunktet var aftalt til 10.00.  
+- Fordeling af arbejdsopgaver: Patrick og Mathias arbejder med kode. Sebastian retter grammatik til i spillet. Benjamin starter på projektrapporten.
+- Efter lidt par-kodning stoppede Mathias og begynde at beskrive de items, der skal bruges i spillet.
+- Sebastian og Benjamin gik sammen om projektrapporten. Der blev opsat formalia med punkter.	
 # Tirsdag - Vejledermøde  
 
 ### Sted: Ø29-507-2             
