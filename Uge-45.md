@@ -16,6 +16,7 @@ Programmering iforhold til tidsplanen. Snakke omkring projektrapport og arbejdsf
 - Efter lidt par-kodning stoppede Mathias og begynde at beskrive de items, der skal bruges i spillet.
 - Sebastian og Benjamin gik sammen om projektrapporten. Der blev opsat formalia med punkter.	
 - Mathias fik færdigbeskrevet items. Og fortsatte med negative modifiers (curses), som påvirkede items. Patrick committede item-branch og derefter testede det igennem. Sebastian og Benjamin oprettede en battle-branch, med fight og flee-function. Vi forsøgte at pushe en ny udgave af branchen item-character, hvilke voldte problemer, så Mathias og Patrick gennemgik manuelt koden og rettede til, indtil den ønskede kode kunne uploades til GutHub.
+- Rettelse items kobles til rum, i stedet for monstre.
 # Tirsdag - Vejledermøde  
 
 ### Sted: Ø29-507-2             
