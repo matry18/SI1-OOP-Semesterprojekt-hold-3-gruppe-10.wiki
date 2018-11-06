@@ -11,19 +11,34 @@ Programmering iforhold til tidsplanen. Snakke omkring projektrapport og arbejdsf
 - Oprette forbindelser mellem monstre og items de giver, når man vinder i kamp.  
 - Oprettelse af kamp-mulighed og flygtemulighed (heriblandt importering af en Random Number Geneator forkortet RNG).  
 ## Referat:  
-  
+ 
 # Tirsdag - Vejledermøde  
 
 ### Sted: Ø29-507-2             
 ### Tidspunkt: 12:30-13:15        
-### Tilstede:         
+### Tilstede: Patrick, Jeppe, Sebastian, Benjamin og Mathias        
 
 ## Forberedelse:     
 
 ## Dagsorden:  
 1. udkast af projektrapporten (processrapport), revurdering af projektgrundlag  
 ## Referat:  
-  
+   - Første udkast af projektrapporten (hvor meget fyld)?  
+Lav så meget af en projektrapport over iteration 1 der kan laves. Den skal videst muligt afspejle en rigtig rapport med fuldt indheld/punkter.  
+Vi skal ikke overdrive indholdet, men gerne tage så meget indhold med som muligt, i forhold til at kunne få konstruktiv feedback.  
+Resume skal med, men det skal ikke være målrettet en virksomhed.  
+- Processrapport  
+Der skal der ikke bruges meget krudt på en procesevaluering til 1. iteration.  
+- Revurdering af projektgrundlag  
+Underspørgsmålet (det første) Om der findes et tabletopspil kan slettes. ALternativ: Vil den ung gentage spiloplevelse, hvis man har prøvet det én gang? (Kan man fastholde den positive oplevelse?)
+- Krav til 1. iteration?  
+Alle krav behøver ikke at være opfyldt til 1. iteration, men kan implementeres senere.  
+- Persona / use cases: Disse kan vi selv definere, vi behøver ikke at lave en undersøgelse af emnet. I vores spil har man samme brugeroplevelse. Det er ikke noget vi skal bekymre os om. Hvis vi får implementeret klasser, vil der indtræffe forskellige spiloplevelser.   
+- Jeppe spørger ind til projektrapporten og hvornår den skrives?  
+En disponering blev præsenteret. Test kan ligge efter afleveringen af koden og inden afleveringen af rapporten. I rapporten ligger der en masse af test-arbejde og arbejde med videreudvikling af spillet.
+Foreløbig dato for eksamen er 22. januar, men det er et STORT HVIS!!!  
+Formålet med faget er at skrive en rapport over, hvordan det er at lave en spil.  
+
 # Fredag - Projektarbejde  
 
 ### Sted:               
