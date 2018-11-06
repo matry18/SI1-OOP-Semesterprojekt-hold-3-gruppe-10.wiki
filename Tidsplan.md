@@ -10,7 +10,7 @@ samt aflevering af første udkast af projektrapport med kode.
 
 ## December
 14. Aflevering af kode
-21. Aflevering af Rapport
+21.  Aflevering af Rapport
 
 ### Uge 01-04
 Eksamen  
