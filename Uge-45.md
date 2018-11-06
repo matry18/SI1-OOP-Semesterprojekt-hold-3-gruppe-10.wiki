@@ -1,7 +1,7 @@
 # Tirsdag - Projektarbejde  
 ### Sted: Ø29-507-2             
 ### Tidspunkt: 10:00-16:00       
-### Tilstede: Patrick, Sebastian, Mathias, Benjamin og Anders (kom senere).        
+### Tilstede: Patrick, Sebastian, Mathias og Benjamin.        
 
 ## Forberedelse:  
 Intet  
