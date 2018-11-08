@@ -70,6 +70,7 @@ Ordstyring: 4,75
 - Sebastian, Benjamin og Mathias arbejder på projektrapporten.  
 ## Referat:  
 - Mens vi ventede på at alle kom blev der rodet lidt med koden til spillet.  
+- Gruppemedlemmerne ankom drypvis fra kl. 09.00-09.20.
 - Da alle var ankommet lagde vi en disponering for dagen.  
 - Patrick arbejdede med kode til spillet for  at kunne samle items op og smide disse.  
 - Benjamin, Sebastian og Mathias arbejdede med projektrapporten.  
