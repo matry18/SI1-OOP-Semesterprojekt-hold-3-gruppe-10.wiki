@@ -75,7 +75,7 @@ Ordstyring: 4,75
 - Benjamin, Sebastian og Mathias arbejdede med projektrapporten.  
 - Patrick uploadede koden til GitHub og vi fik merget dagens kode sammen med den igangværende branch.  
   
-# Tirsdag - Projektarbejde  
+# Fredag - Projektarbejde  
 ### Sted: Ø29-507-2  
 ### Tidspunkt: 09.00             
 ### Tilstede:   
