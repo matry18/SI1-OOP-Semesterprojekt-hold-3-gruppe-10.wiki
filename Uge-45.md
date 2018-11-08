@@ -60,10 +60,14 @@ Ordstyring: 4,75
 
 ### Sted: Ø28-508a-2                
 ### Tidspunkt: 09.00             
-### Tilstede:             
+### Tilstede: Patrick, Benjamin, Sebastian og Mathias            
 
 ## Forberedelse:  
-
+- Mathias havde arbejdet lidt med items, så disse let kunne implementeres i spillet.  
+- Benjamin havde arbejdet med implementering af flee-funktionen og i battle-mode.  
 ## Dagsorden:  
-- Projektrapport (3 personer) og programmering (2 personer).    
+- Patrick arbejder med kode til spillet (itemsfunktion).      
+- Sebastian, Benjamin og Mathias arbejder på projektrapporten.  
 ## Referat:  
+- Mens vi ventede på at alle kom blev der rodet lidt med koden til spillet.
+- Da alle var ankommet lagde vi en disponering for dagen.
