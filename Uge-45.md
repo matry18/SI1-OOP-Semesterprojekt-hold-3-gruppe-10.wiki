@@ -79,3 +79,8 @@ Ordstyring: 4,75
 ### Sted: Ø29-507-2  
 ### Tidspunkt: 09.00             
 ### Tilstede:   
+## Forberedelse:  
+Ingen.  
+## Dagsorden:  
+Winning- og loosing condition, stige i level, få loot til at virke, få items til at virke, få curses til at virke. Lave test og debugging.  
+## Referat:  
