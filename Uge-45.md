@@ -71,3 +71,6 @@ Ordstyring: 4,75
 ## Referat:  
 - Mens vi ventede på at alle kom blev der rodet lidt med koden til spillet.
 - Da alle var ankommet lagde vi en disponering for dagen.
+- Patrick arbejdede med kode til spillet for  at kunne samle items op og smide disse.
+- Benjamin, Sebastian og Mathias arbejdede med projektrapporten.
+- Patrick uploadede koden til GitHub og vi fik merget dagens kode sammen med den igangværende branch.
