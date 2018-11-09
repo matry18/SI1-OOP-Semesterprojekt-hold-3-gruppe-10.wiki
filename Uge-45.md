@@ -85,3 +85,21 @@ Ingen.
 ## Dagsorden:  
 Winning- og loosing condition, stige i level, få loot til at virke, få items til at virke, få curses til at virke. Lave test og debugging.  
 ## Referat:  
+FREDAGREFERAT:
+- Sebastian meldte afbud pga. sygdom.  
+- Mathias gav en update på de ændringer der var tilføjet siden programmeringscaféen.  
+- Det blev besluttede at udelade OneTimeUse-funktionen pga. tidsmangel. Bad stuff fik ændret funktionalitet, for at kunne nå at implementere det inden for tidsrammen. Curse-funktionen blev også redigeret i forhold til en realistisk tidsplan.  
+- Vi blev i tvivl om, hvorvidt vi skulle have vejledermøde på tirsdag, når vi også skal fremlægge senere på dagen.  
+- Patrick arbejdede lidt på rapporten.  
+- Mathias og Benjamin par-kodede og efter noget tid joinede Patrick. Der blev arbejdet med winning-conditon og visuelle consol-rettelser.  
+- Der blev oprettet en commando der udskriver karakter stats.  
+- Losing condition blev formuleret og implementeret.  
+- Fight og flee-funktion blev rettet til, så kommandoerne kun kan kaldes, når det er ralevant.  
+- Kommando for regler blev implementeret, så brugeren ved, hvornår man vinder eller taber spillet.  
+- I spillet mangler der følgende funktionalitet: Curse-funktion, roll-funktion, øget brugervenlighed ved kommandoer, item der påvirker flee-funktion.  
+- F-O:  
+Fremmøde: 4  
+Fysiske rammer: 5  
+Teknologi: 4,3  
+Motivation: 4,3  
+Produktivitet: 5  
