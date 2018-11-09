@@ -79,7 +79,7 @@ Ordstyring: 4,75
 # Fredag - Projektarbejde  
 ### Sted: Ø29-507-2  
 ### Tidspunkt: 09.00             
-### Tilstede:   
+### Tilstede: Patrick, Benjamin og Mathias.  
 ## Forberedelse:  
 Ingen.  
 ## Dagsorden:  
