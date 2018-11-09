@@ -2,7 +2,7 @@ Titel - Uge 46
   
 # Tirsdag - Projektarbejde  
 ### Sted:              
-### Tidspunkt:        
+### Tidspunkt: 10.00       
 ### Tilstede:         
 
 ## Forberedelse:  
