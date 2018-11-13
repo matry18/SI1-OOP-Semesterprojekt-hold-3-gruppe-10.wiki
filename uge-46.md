@@ -11,7 +11,10 @@ Intet.
 - Evt. rette roll-funktion til.  
 - Fordele punkter til præsentation.  
 - Forberede præsentation.  
+- Help kommandoen skal udvides (hvad gør de andre kommandoer).  
 ## Referat:  
+- Vi reviderede vores dagsorden; tilføjede nogle flere punkter.  
+-   
   
 # Tirsdag - Vejledermøde  
 
