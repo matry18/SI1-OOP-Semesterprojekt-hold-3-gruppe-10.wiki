@@ -35,7 +35,7 @@ Intet.
   Kortfunktion med oversigtskort. Kan enten laves grafisk, eller laves som et 2D array.  
 Brugeroplevelse / læring, set i relation til formålet.  
 Tidsplan samlet for hele projektet / samlet for alle iterationer. Den bliver præsenteret én gang.  
-Tidsplan klna ligge i bilag.  
+Tidsplan kan ligge i bilag.  
 Tidsplan for kun 1. iteration.  
 Det skal være mere påtvungen at samle flere spillere om spillet og ikke kun singlepalyer. Man kunne evt. lave turbaseret spil, med to spillere. Evt. kunne gå sammen om at besejre monstre.  
 Evt. turbaseret med to personer om, hvem der kan vinde spillet først.  
