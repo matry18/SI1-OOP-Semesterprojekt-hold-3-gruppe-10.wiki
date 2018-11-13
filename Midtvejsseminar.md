@@ -1,0 +1,1 @@
+Docs til midtvejsseminar: https://docs.google.com/document/d/1yRCFLwtHQEZVYBrUwNM5qmr4UG7eirEBFWepuqPXTaw/edit?usp=sharing
