@@ -52,8 +52,8 @@ Forslag om at implementere en highscore. Hvilket navn / spiller skal den relater
 Evt. opdele f.eks. Game i flere klasser og pakker.  
 # Fredag - Projektarbejde  
 
-### Sted:               
-### Tidspunkt:            
+### Sted: Projektrum 1.021 Ø27-507-2              
+### Tidspunkt: 10.00-12.00           
 ### Tilstede:             
 
 ## Forberedelse:  
