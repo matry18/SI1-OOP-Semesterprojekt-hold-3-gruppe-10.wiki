@@ -50,14 +50,14 @@ Hvis man kommer tilbage til et rum, hvor der ligger "gammelt" loot, bør det vis
 Til rapporten bør vi komme ind på, hvilken softwareprocesmodel(ler) vi har brugt undervejs. Vi har i høj grad været agile og relativt lidt liniære.
 Forslag om at implementere en highscore. Hvilket navn / spiller skal den relatere sig til?  
 Evt. opdele f.eks. Game i flere klasser og pakker.  
-# Fredag - Projektarbejde  
+# Torsdag - Projektarbejde  
 
 ### Sted: Projektrum 1.021 Ø27-507-2              
 ### Tidspunkt: 10.00-12.00           
-### Tilstede:             
+### Tilstede: Benjamim, Mathias, Patrick og Sebastian            
 
 ## Forberedelse:  
 
 ## Dagsorden:  
-  
+Rapport-skrivning.  
 ## Referat:  
