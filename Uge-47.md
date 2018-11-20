@@ -35,7 +35,7 @@ Vi har udarbejdet nogle 'usercases' bestående af vores individuelle forudsætni
 • Mere information til brugeren mht. at gøre det rigtige, eller fortælle brugeren når personen gør noget forkert.  
 • Med hensyn til spillets fundament, kunne en ekstraordinær ting at implementere godt være at udarbejde lidt tilfældigheds generering.  
 
-## Evaluering 5-O på:  
+### Evaluering 5-O på:  
 Teknologi: 5  
 Feedback: 5  
 Produktivitet: 5  
