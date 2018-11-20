@@ -35,8 +35,12 @@ Vi har udarbejdet nogle 'usercases' bestående af vores individuelle forudsætni
 • Mere information til brugeren mht. at gøre det rigtige, eller fortælle brugeren når personen gør noget forkert.  
 • Med hensyn til spillets fundament, kunne en ekstraordinær ting at implementere godt være at udarbejde lidt tilfældigheds generering.  
 
-## Evaluering:
-
+## Evaluering 5-O på:  
+Produktivitet: 5  
+Teknik: 3,25  
+Motivation: 3,75  
+Fremmøde: 4,25  
+Fysisk ramme: 5  
   
 # Fredag - Projektarbejde  
 
