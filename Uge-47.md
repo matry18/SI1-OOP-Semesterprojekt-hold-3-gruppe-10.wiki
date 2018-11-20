@@ -8,7 +8,10 @@ Titel - Uge 47
 ## Forberedelse: Intet  
 
 ## Dagsorden:  
-- Tidsplan for #2 iteration m. backlock 
+- Tidsplan for #2 iteration m. backlock  
+- Lagdeling  
+- Mere funktionalitet  
+- GUI  
 
 ## Referat:  
   
