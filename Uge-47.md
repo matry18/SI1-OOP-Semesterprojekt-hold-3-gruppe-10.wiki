@@ -36,11 +36,10 @@ Vi har udarbejdet nogle 'usercases' bestående af vores individuelle forudsætni
 • Med hensyn til spillets fundament, kunne en ekstraordinær ting at implementere godt være at udarbejde lidt tilfældigheds generering.  
 
 ## Evaluering 5-O på:  
+Teknologi: 5  
+Feedback: 5  
 Produktivitet: 5  
-Teknik: 3,25  
-Motivation: 3,75  
-Fremmøde: 4,25  
-Fysisk ramme: 5  
+Ordstyring: 5  
   
 # Fredag - Projektarbejde  
 
