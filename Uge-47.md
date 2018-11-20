@@ -13,19 +13,26 @@ Titel - Uge 47
 - Mere funktionalitet  
 - GUI  
 
-## Referat:  
+## Referat: Som start på dagen har vi reflekteret over at have kommet over afleveringen af første iteration af vores projektarbejde, dermed har vi 'brainstormet' og diskuteret os frem til en prototype til en tidsplan (sluttende den 14. December, sidste kodeaflevering). 
+Vi har udarbejdet nogle 'usercases' bestående af vores individuelle forudsætninger til en grafik brugerflade til vores spil. Ud fra dem er vi da så småt begyndt på at arbejde på første 'stage' (JavaFX) til det som vi forudser kommer til at blive den primære brugerflade som brugeren kommer til at se (Rum m. inventory, diverse knapper som kompas, kamp, menu, etc.).  
   
 # Tirsdag - Vejledermøde  
 
 ### Sted: Ø29-507-2             
 ### Tidspunkt: 12.30-13.15         
-### Tilstede:         
-
+### Tilstede: Benjamin, Patrick, Mathias og Anders  
+  
 ## Forberedelse:     
 
 ## Dagsorden:  
-- Feedback på raport og kode    
+- Feedback på rapport og kode    
 ## Referat:  
+• Mere overordnet beskrivelse i procesrapporten, ikke detaljeret beskrivelse.  
+• Mere fokus på at beskrive funktionelle dele i koden som er stort set ens (items generelt), dermed så tage koncept eksempler som kan beskrive systemet i sig selv.  
+• Tidsplanmæssigt, skal vi bare skrive essentielle ting (bare uddybende nok til at man kan tage op senere) løbende, idet vi har ugen mellem den 14. og 21. December til kun at skrive rapport.  
+•  Mht. kode skal vi have mere fokus på at have "handlers" i vores kode, dvs. mindre 'hardcoded' objekter. Arbejde på handlers der kan generérer de forskellige objekter (med fokus på items, måske curses og endda rooms også).  
+• Mere information til brugeren mht. at gøre det rigtige, eller fortælle brugeren når personen gør noget forkert.  
+• Med hensyn til spillets fundament, kunne en ekstraordinær ting at implementere godt være at udarbejde lidt tilfældigheds generering.  
   
 # Fredag - Projektarbejde  
 
