@@ -16,6 +16,12 @@ Titel - Uge 47
 ## Referat: 
 Som start på dagen har vi reflekteret over at have kommet over afleveringen af første iteration af vores projektarbejde, dermed har vi 'brainstormet' og diskuteret os frem til en prototype til en tidsplan (sluttende den 14. December, sidste kodeaflevering). 
 Vi har udarbejdet nogle 'usercases' bestående af vores individuelle forudsætninger til en grafik brugerflade til vores spil. Ud fra dem er vi da så småt begyndt på at arbejde på første 'stage' (JavaFX) til det som vi forudser kommer til at blive den primære brugerflade som brugeren kommer til at se (Rum m. inventory, diverse knapper som kompas, kamp, menu, etc.).  
+### 5-O på:  
+Produktivitet: 4,25  
+Teknik: 4,5  
+Motivation: 3,75  
+Fremmøde: 4,25  
+Fysisk ramme: 5  
   
 # Tirsdag - Vejledermøde  
 
