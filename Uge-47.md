@@ -21,7 +21,7 @@ Titel - Uge 47
 ## Forberedelse:     
 
 ## Dagsorden:  
-- Feedback på det afleverede materiale    
+- Feedback på raport og kode    
 ## Referat:  
   
 # Fredag - Projektarbejde  
