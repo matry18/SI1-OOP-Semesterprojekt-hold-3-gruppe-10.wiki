@@ -34,6 +34,9 @@ Vi har udarbejdet nogle 'usercases' bestående af vores individuelle forudsætni
 •  Mht. kode skal vi have mere fokus på at have "handlers" i vores kode, dvs. mindre 'hardcoded' objekter. Arbejde på handlers der kan generérer de forskellige objekter (med fokus på items, måske curses og endda rooms også).  
 • Mere information til brugeren mht. at gøre det rigtige, eller fortælle brugeren når personen gør noget forkert.  
 • Med hensyn til spillets fundament, kunne en ekstraordinær ting at implementere godt være at udarbejde lidt tilfældigheds generering.  
+
+## Evaluering:
+
   
 # Fredag - Projektarbejde  
 
