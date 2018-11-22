@@ -49,8 +49,8 @@ Ordstyring: 5
   
 # Fredag - Projektarbejde  
 
-### Sted:               
-### Tidspunkt:            
+### Sted: Ø29-507-2                
+### Tidspunkt: 10.00           
 ### Tilstede:             
 
 ## Forberedelse:  
