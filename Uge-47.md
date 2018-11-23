@@ -59,4 +59,4 @@ Ordstyring: 5
 Arbejde med brugergrænseflade, grafik / level editor, multiplayer.  
   
 ## Referat:  
-
+Anders & Mathias er sat på at arbejde med GUI (brugergrænseflade), dog ikke meget fremskridt denne gang. Sebastian har stået for at lave grafik til spillet som vi senere vil implementere gennem grænsefladen. Derudover har Patrick & Mathias arbejdet på lokal multiplayer.  
