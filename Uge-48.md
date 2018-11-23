@@ -1,25 +1,26 @@
 Titel - Uge 48 
   
 # Tirsdag - Projektarbejde  
-### Sted:              
-### Tidspunkt:        
+### Sted: Ø29-507-2  
+### Tidspunkt:  
 ### Tilstede:         
 
-## Forberedelse:  
+## Forberedelse: Læse op på de forskellige OOP moduler vi har haft til nemmer at konfigurere GUI sammen med selve spillet.    
 
-## Dagsorden:  
+## Dagsorden: Implementer brugergrænsefladen sammen med selve spillet måske gennem et interface.    
 
 ## Referat:  
   
 # Tirsdag - Vejledermøde  
 
-### Sted:            
-### Tidspunkt:        
+### Sted: Ø29-507-2  
+### Tidspunkt: 12:30  
 ### Tilstede:         
 
 ## Forberedelse:     
 
 ## Dagsorden:  
+• 
   
 ## Referat:  
   
