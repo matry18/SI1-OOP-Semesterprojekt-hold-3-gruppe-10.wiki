@@ -5,9 +5,11 @@ Titel - Uge 48
 ### Tidspunkt:  
 ### Tilstede:         
 
-## Forberedelse: Læse op på de forskellige OOP moduler vi har haft til nemmer at konfigurere GUI sammen med selve spillet.    
+## Forberedelse:  
+Læse op på de forskellige OOP moduler vi har haft til nemmer at konfigurere GUI sammen med selve spillet.    
 
-## Dagsorden: Implementer brugergrænsefladen sammen med selve spillet måske gennem et interface.    
+## Dagsorden:  
+Implementer brugergrænsefladen sammen med selve spillet måske gennem et interface.    
 
 ## Referat:  
   
