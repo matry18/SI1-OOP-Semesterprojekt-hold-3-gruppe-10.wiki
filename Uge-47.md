@@ -51,10 +51,12 @@ Ordstyring: 5
 
 ### Sted: Ø29-507-2                
 ### Tidspunkt: 10.00           
-### Tilstede:             
+### Tilstede: Anders, Sebastian, Benjamin, Patrick & Mathias  
 
 ## Forberedelse:  
 
 ## Dagsorden:  
+Arbejde med brugergrænseflade, grafik / level editor, multiplayer.  
   
 ## Referat:  
+
