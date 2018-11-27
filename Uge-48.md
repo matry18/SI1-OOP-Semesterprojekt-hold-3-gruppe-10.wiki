@@ -40,10 +40,10 @@ Der blev snakket omkring at vi nok ikke har så mange spørgsmål i konstruktion
 Dog kom vi ind på omkring en spørgeundersøgelse omkring hvor vigtig det var i forhold til vores hovedspørgsmål og at vi skal have fundet ud af hvad vil vi finde frem til.    
 Vi snakkede omkring multiplayer med at hvis vi lavede, som 2 forskellige spil, var der ingen grund til at skiftets om det på en computer og man bare kunne spille 1 spil på 2 computere. 
 Vi var inde og kigge på GUI med hvor langt vi var og kom ind på hvordan vi skulle få spillets funktioner indover GUI og at vi ikke behøvede interface til at få det til at virke.   
-# Fredag - Projektarbejde  
+# Torsdag - Projektarbejde  
 
 ### Sted:               
-### Tidspunkt:            
+### Tidspunkt: 10.00           
 ### Tilstede:             
 
 ## Forberedelse:
