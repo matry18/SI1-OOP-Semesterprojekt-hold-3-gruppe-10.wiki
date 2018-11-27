@@ -3,7 +3,7 @@ Titel - Uge 48
 # Tirsdag - Projektarbejde  
 ### Sted: Ø29-507-2  
 ### Tidspunkt: 09:00 - 16:00   
-### Tilstede: Mathias, Benjamin og Måske Sebastian (Anders og Patrick ligger syg)          
+### Tilstede: Mathias, Benjamin og Sebastian (Anders og Patrick ligger syg)          
 
 ## Forberedelse:  
 Læse op på de forskellige OOP moduler vi har haft til nemmer at konfigurere GUI sammen med selve spillet.    
