@@ -49,11 +49,11 @@ Vi var inde og kigge på GUI med hvor langt vi var og kom ind på hvordan vi sku
 ## Forberedelse:
 Ud fra template givet af Sebastian skal så mange af monstre laves.
 Uddelingen af arbejde er således fordelt:   
-1M-15M Mathias
-16M-28M Anders
-29M-39M Benjamin
-2C-40C Patrick
-Items Sebastian
+* 1M-15M Mathias
+* 16M-28M Anders
+* 29M-39M Benjamin
+* 2C-40C Patrick
+* Items Sebastian
 ## Dagsorden:  
   
 ## Referat:  
