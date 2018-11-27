@@ -10,6 +10,10 @@ Læse op på de forskellige OOP moduler vi har haft til nemmer at konfigurere GU
 
 ## Dagsorden:  
 Implementer brugergrænsefladen sammen med selve spillet måske gennem et interface.    
+- Procedure for formelle roller  
+- Multiplayer  
+- Grafik til GUI  
+- GUI  
 
 ## Referat:  
 Opdelingen af ordstyre og referant har ikke været specialt godt og derfor vil vi tage det op og vende igen omkring en fast lagt tidspunkt at det skal være valgt og at kalenderinvitation ikke bliver sendt ud i ordentlig tid.
@@ -23,7 +27,9 @@ Opdelingen af ordstyre og referant har ikke været specialt godt og derfor vil v
 ## Forberedelse:     
 
 ## Dagsorden:  
-• 
+- Evt. spørgsmål til interface for GUI mellem Domain og brugerinterface  
+- Skal vi lave spørgeundersøgelsen inden afleveringen?  
+- ?  
   
 ## Referat:  
   
