@@ -17,6 +17,10 @@ Implementer brugergrænsefladen sammen med selve spillet måske gennem et interf
 
 ## Referat:  
 Opdelingen af ordstyre og referant har ikke været specialt godt og derfor vil vi tage det op og vende igen omkring en fast lagt tidspunkt at det skal være valgt og at kalenderinvitation ikke bliver sendt ud i ordentlig tid.
+* Der er blevet lavet kort over de forskellige items, som vi har med at gøre.
+* Multiplayer var blevet lavet til at kunne sidde på en pc og spille med 3 bevægelser
+* Gui fået sat help knap til at virke med en ekstra vindue, som åbner op med tekst og quit knappen virker, Winner og Loser endscreens er blevet lavet
+
   
 # Tirsdag - Vejledermøde  
 
@@ -32,15 +36,24 @@ Opdelingen af ordstyre og referant har ikke været specialt godt og derfor vil v
 - ?  
   
 ## Referat:  
-  
+Der blev snakket omkring at vi nok ikke har så mange spørgsmål i konstruktionsfasen og at det derfor ikke gjorde så meget hvis vi ikke havde nogle spørgsmål.
+Dog kom vi ind på omkring en spørgeundersøgelse omkring hvor vigtig det var i forhold til vores hovedspørgsmål og at vi skal have fundet ud af hvad vil vi finde frem til.    
+Vi snakkede omkring multiplayer med at hvis vi lavede, som 2 forskellige spil, var der ingen grund til at skiftets om det på en computer og man bare kunne spille 1 spil på 2 computere. 
+Vi var inde og kigge på GUI med hvor langt vi var og kom ind på hvordan vi skulle få spillets funktioner indover GUI og at vi ikke behøvede interface til at få det til at virke.   
 # Fredag - Projektarbejde  
 
 ### Sted:               
 ### Tidspunkt:            
 ### Tilstede:             
 
-## Forberedelse:  
-
+## Forberedelse:
+Ud fra template givet af Sebastian skal så mange af monstre laves.
+Uddelingen af arbejde er således fordelt:   
+1M-15M Mathias
+16M-28M Anders
+29M-39M Benjamin
+2C-40C Patrick
+Items Sebastian
 ## Dagsorden:  
   
 ## Referat:  
