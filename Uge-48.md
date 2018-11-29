@@ -64,3 +64,5 @@ Uddelingen af arbejde er således fordelt:
 - Sebastian fandt billeder til de forskellige rum.  
 - Mathias rettede lidt i de vinduer, som skal poppe op, når man hhv. vinder og taber spillet, så deres quit-knapper fik funktionalitet.  
 - Patrick og Mathias forsøgte at få GUI til at virke med directions.  
+
+- Vi skal spørge Jeppe ind til, i hvor stor udstrækning vi skal bruge interfacet?  
