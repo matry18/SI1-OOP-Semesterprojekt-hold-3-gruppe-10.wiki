@@ -64,5 +64,19 @@ Uddelingen af arbejde er således fordelt:
 - Sebastian fandt billeder til de forskellige rum.  
 - Mathias rettede lidt i de vinduer, som skal poppe op, når man hhv. vinder og taber spillet, så deres quit-knapper fik funktionalitet.  
 - Patrick og Mathias forsøgte at få GUI til at virke med directions.  
-
+- Patrick har uploadet alle curses.  
+- Mathias har uploadet monstre fra rum 1-15.  
+- Sebastian har uploadet items, med undtagelse af 1.  
+- Der mangler monstre fra rum 16-39.  
+- Der er lavet 5 billeder til rum.  
+- Der er lavet 1 billede til startskærm.  
+- I GUI er der funktionalitet i west, north, south, east, flee, loot, help, quit og fight.  
+- Winning og losing-condition virker ikke, men der er oprettet vinduer til, når man vinder eller taber spillet.  
+- Anders har parallelt arbejdet med GUI, muligvis dobbeltarbejde, da noget af funktionaliteten allerede var udviklet.  
 - Vi skal spørge Jeppe ind til, i hvor stor udstrækning vi skal bruge interfacet?  
+- Five-0:  
+Teknologi: 5  
+Fysiske rammer: 3  
+Fremmøde: 3  
+Motivation: 3,66  
+Produktivitet: 3,66  
