@@ -44,7 +44,7 @@ Vi var inde og kigge på GUI med hvor langt vi var og kom ind på hvordan vi sku
 
 ### Sted:               
 ### Tidspunkt: 10.00           
-### Tilstede:             
+### Tilstede: Patrick, Mathias og Sebastian. Både Anders og Benjamin var syge.            
 
 ## Forberedelse:
 Ud fra template givet af Sebastian skal så mange af monstre laves.
@@ -55,5 +55,12 @@ Uddelingen af arbejde er således fordelt:
 * 2C-40C Patrick
 * Items Sebastian
 ## Dagsorden:  
+- Billeder uploades på det fælles Google-drev (se Discord for link). Formatet skal være .png  
+- Arbejde på GUI  
+- Finde billeder til rum  
   
 ## Referat:  
+- Billedformatet blev rettet til, så de alle var af .png-typen og derefter uploadet til det fælles Google-drev.  
+- Sebastian fandt billeder til de forskellige rum.  
+- Mathias rettede lidt i de vinduer, som skal poppe op, når man hhv. vinder og taber spillet, så deres quit-knapper fik funktionalitet.  
+- Patrick og Mathias forsøgte at få GUI til at virke med directions.  
