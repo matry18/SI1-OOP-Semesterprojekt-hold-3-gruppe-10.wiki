@@ -1,0 +1,43 @@
+Uge 49
+  
+# Mandag- Projektarbejde  
+### Sted:  Grupperum bygning 44.               
+### Tidspunkt: 10.00       
+### Tilstede: Patrick, Benjamin og Mathias. Sebastian har meldt sig syg. Anders har ikke givet lyd.        
+
+## Forberedelse: Intet  
+
+## Dagsorden:  
+- Udpege refent og ordstyrer.  
+- GUI med implementering af funktionalitet.  
+- Uploade billeder til GUI på fælles G-drev.  
+- Indsætte rumbilleder i spillet.  
+
+## Referat:  
+- Vi brugte 30 min. på at finde et lokale. Derefter brugte vi lidt tid på at lave en dagsorden, udpege referent og ordstyrer til tirsdagsmødet.  
+- Benjamin meldte sig som ordstyrer til tirsdagsvejledermødet. Mathias melder sig som referent fur uge 49.  
+- Tirsdagens vejledermøe må blive flyttet pga. undervisningsmodul på ordinært vejledertidspunkt.  
+  
+# Tirsdag - Vejledermøde  
+
+### Sted:            
+### Tidspunkt:        
+### Tilstede:         
+
+## Forberedelse:     
+
+## Dagsorden:  
+  
+## Referat:  
+  
+# Fredag - Projektarbejde  
+
+### Sted:               
+### Tidspunkt:            
+### Tilstede:             
+
+## Forberedelse:  
+
+## Dagsorden:  
+  
+## Referat:  
