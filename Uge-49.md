@@ -17,6 +17,7 @@ Uge 49
 - Vi brugte 30 min. på at finde et lokale. Derefter brugte vi lidt tid på at lave en dagsorden, udpege referent og ordstyrer til tirsdagsmødet.  
 - Benjamin meldte sig som ordstyrer til tirsdagsvejledermødet. Mathias melder sig som referent fur uge 49.  
 - Tirsdagens vejledermøe må blive flyttet pga. undervisningsmodul på ordinært vejledertidspunkt.  
+- OneTimeUse forsøges at implementeres, så de skal aktivt bruges af spilleren og påvirker spillerens damage-effekt i en kamp spilleren selv vælger.  
   
 # Tirsdag - Vejledermøde  
 
