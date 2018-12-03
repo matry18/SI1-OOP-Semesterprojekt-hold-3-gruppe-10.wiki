@@ -20,7 +20,13 @@ Uge 49
 - OneTimeUse forsøges at implementeres, så de skal aktivt bruges af spilleren og påvirker spillerens damage-effekt i en kamp spilleren selv vælger.  
 - Når man vinder eller taber spillet, kommer der et vindue op og fortæller spilleren udfaldet. Man dog fortsætte spillet efter man har vundet eller tabt.  
 - Rettede fejlen med at man kan fortsætte spillet, efter man har tabt spillet. Teknisk set bliver skærmen med spillet bare skjult.  
-- OneTimeUse blev implementeret i Multiplayer-branch.
+- OneTimeUse blev implementeret ud fra Multiplayer-branch.  
+5-0:  
+- Produktivitet: 3,66  
+- Fremmøde: 3,33  
+- Fysiske rammer: 2,66  
+- Teknologi: 3,66  
+- Motivation: 4  
   
 # Tirsdag - Vejledermøde  
 
