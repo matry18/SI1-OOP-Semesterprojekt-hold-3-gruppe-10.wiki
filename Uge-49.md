@@ -19,6 +19,7 @@ Uge 49
 - Tirsdagens vejledermøe må blive flyttet pga. undervisningsmodul på ordinært vejledertidspunkt.  
 - OneTimeUse forsøges at implementeres, så de skal aktivt bruges af spilleren og påvirker spillerens damage-effekt i en kamp spilleren selv vælger.  
 - Når man vinder eller taber spillet, kommer der et vindue op og fortæller spilleren udfaldet. Man dog fortsætte spillet efter man har vundet eller tabt.  
+- Rettede fejlen med at man kan fortsætte spillet, efter man har tabt spillet. Teknisk set bliver skærmen med spillet bare skjult.
   
 # Tirsdag - Vejledermøde  
 
