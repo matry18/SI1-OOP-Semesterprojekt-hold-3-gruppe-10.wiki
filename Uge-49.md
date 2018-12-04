@@ -27,6 +27,7 @@ Uge 49
 - Fysiske rammer: 2,66  
 - Teknologi: 3,66  
 - Motivation: 4  
+
 # Tirsdag - Projektarbejde  
 ### Sted: Samme som altid.               
 ### Tidspunkt: 10.00       
@@ -35,7 +36,9 @@ Uge 49
 ## Forberedelse: Intet  
 
 ## Dagsorden:  
-- 
+- Implementere billeder i GUI.  
+- Spille Munchkin.  
+- Evt. merge multiplayer med GUI.  
 
 ## Referat:  
 -
