@@ -44,12 +44,14 @@ Uge 49
 - Vi fik implementeret billeder i de første par rum. Vi overvejer, hvordan vi skal implementere monstre, curse og items-billeder, så vi ændrede lidt i Scene Builder, for at kunne indsætte disse kort overi et rum-billedet.  
 - Der blev koblet billeder til alle rum.  
 - Vi snakkede om, hvornår vi vil starte på rapporten. Hvis stort set alt GUI er på plads på fredag, kan vi bruge den kommende uge til at arbejde på rapporten.  
+- Der blev indsat en kompasrose som billedfil ved knapperne. Efter lang tids tilretning i hhv. photoshop og SceneBuilder blev resultatet som ønsket.  
+- Når man spiller spillet, er monstre-kort synlige. Når monstre er besejret vises det item man kan loote. Når man kommer til et rum med curses, placeres det forbandede item sig i inventory. Når man forlader et rum med et besejret monster, eller curse, er de væk når man kommer tilbage.  
 5-0:  
-- Produktivitet:
-- Fremmøde: 
-- Fysiske rammer: 
-- Teknologi: 
-- Motivation: 
+- Produktivitet: 4,66  
+- Fremmøde: 3,33  
+- Fysiske rammer: 5   
+- Teknologi: 5  
+- Motivation: 3,66  
     
 
 # Tirsdag - Vejledermøde  
@@ -76,6 +78,27 @@ Feedback: 4
 Produktivitet: 5  
 Ordstyring: 4,66  
   
+
+# Onsdag - Projektarbejde  
+### Sted: Vi mødes foran forelæsningslokalet efter forelæsningen.             
+### Tidspunkt: 12.00       
+### Tilstede:   
+
+## Forberedelse: Intet  
+
+## Dagsorden:  
+- Slavearbejde med GUI.  
+- Få vist attack-level og karakter-level.  
+- Tilpasse output-tekst i textField.
+## Referat:  
+- 
+5-0:  
+- Produktivitet: 
+- Fremmøde: 
+- Fysiske rammer: 
+- Teknologi:   
+- Motivation: 
+
 # Fredag - Projektarbejde  
 
 ### Sted:               
