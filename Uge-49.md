@@ -50,7 +50,7 @@ Uge 49
 # Tirsdag - Vejledermøde  
 
 ### Sted: Det sædvanlige lokale.           
-### Tidspunkt: Benjamin undersøger hvornår Jeppe kan mødes.         
+### Tidspunkt: 13.30-14-15.  
 ### Tilstede:         
 
 ## Forberedelse:     
