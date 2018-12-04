@@ -43,6 +43,7 @@ Uge 49
 ## Referat:  
 - Vi fik implementeret billeder i de første par rum. Vi overvejer, hvordan vi skal implementere monstre, curse og items-billeder, så vi ændrede lidt i Scene Builder, for at kunne indsætte disse kort overi et rum-billedet.  
 - Der blev koblet billeder til alle rum.  
+- Vi snakkede om, hvornår vi vil starte på rapporten. Hvis stort set alt GUI er på plads på fredag, kan vi bruge den kommende uge til at arbejde på rapporten.  
 5-0:  
 - Produktivitet:
 - Fremmøde: 
