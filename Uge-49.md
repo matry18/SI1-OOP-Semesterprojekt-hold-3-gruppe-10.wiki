@@ -42,6 +42,7 @@ Uge 49
 
 ## Referat:  
 - Vi fik implementeret billeder i de første par rum. Vi overvejer, hvordan vi skal implementere monstre, curse og items-billeder, så vi ændrede lidt i Scene Builder, for at kunne indsætte disse kort overi et rum-billedet.  
+- Der blev koblet billeder til alle rum.  
 5-0:  
 - Produktivitet:
 - Fremmøde: 
@@ -54,15 +55,21 @@ Uge 49
 
 ### Sted: Det sædvanlige lokale.           
 ### Tidspunkt: 13.30-14-15.  
-### Tilstede:         
+### Tilstede: Benjamin, Patrick, Mathias og Jeppe. Sebastian havde meldt sig syg og Anders har ikke givet lyd.          
 
-## Forberedelse:     
+## Forberedelse: Intet.  
 
 ## Dagsorden:  
-- Kan der komme for meget logik ind i FXMLController-klassen?  
-- I hvor stor udstrækning skal vi bruge interface?  
+1. Kan der komme for meget logik ind i FXMLController-klassen?  
+2. I hvor stor udstrækning skal vi bruge interface?  
 ## Referat:  
-  
+1. Med udgangspunkt i, hvor meget logik vores controller har, er det intet problem. Hvis controlleren arbejder med en masse logik, som ikke ligger i klassen, skal man overveje at placere logikken i controller-klassen. Sålænge controllerne håndterer logikken ens, er det ikke noget problem, at det en "lang".  
+2. Interfaces bruges a la en opskrift / eller template, på større projekter, med flere projektmedlemmer. I vores tilfælde behøver vi ikke at anvende interface og vi vil ikke få hug for det.  
+3. Spørgsmål fra Jeppe:
+- Hvordan ser det ud med tidsplanen? Vi er med og regner med at være færdige med GUI på fredag.  
+- Hvordan går det med multiplayer-funktionen. Vi har noget funktionalitet i multiplayer, men det er ikke afballanceret.  
+- Hvordan går det med jeres probelmformuleringen og rapporten? Vi skal overveje, hvornår spillet er færdigt nok til, at vi kan besvare underspørgsmål og hovedspørgsmål. KOM I GANG!  
+
 # Fredag - Projektarbejde  
 
 ### Sted:               
