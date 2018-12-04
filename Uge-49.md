@@ -27,7 +27,26 @@ Uge 49
 - Fysiske rammer: 2,66  
 - Teknologi: 3,66  
 - Motivation: 4  
-  
+# Tirsdag - Projektarbejde  
+### Sted: Samme som altid.               
+### Tidspunkt: 10.00       
+### Tilstede: Patrick, Benjamin og Mathias. Sebastian har meldt sig syg. Anders har ikke givet lyd.        
+
+## Forberedelse: Intet  
+
+## Dagsorden:  
+- 
+
+## Referat:  
+-
+5-0:  
+- Produktivitet:
+- Fremmøde: 
+- Fysiske rammer: 
+- Teknologi: 
+- Motivation: 
+    
+
 # Tirsdag - Vejledermøde  
 
 ### Sted: Det sædvanlige lokale.           
