@@ -41,7 +41,7 @@ Uge 49
 - Evt. merge multiplayer med GUI.  
 
 ## Referat:  
--
+- Vi fik implementeret billeder i de første par rum. Vi overvejer, hvordan vi skal implementere monstre, curse og items-billeder, så vi ændrede lidt i Scene Builder, for at kunne indsætte disse kort overi et rum-billedet.  
 5-0:  
 - Produktivitet:
 - Fremmøde: 
