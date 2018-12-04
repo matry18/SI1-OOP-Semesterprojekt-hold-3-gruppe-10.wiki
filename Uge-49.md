@@ -69,7 +69,12 @@ Uge 49
 - Hvordan ser det ud med tidsplanen? Vi er med og regner med at være færdige med GUI på fredag.  
 - Hvordan går det med multiplayer-funktionen. Vi har noget funktionalitet i multiplayer, men det er ikke afballanceret.  
 - Hvordan går det med jeres probelmformuleringen og rapporten? Vi skal overveje, hvornår spillet er færdigt nok til, at vi kan besvare underspørgsmål og hovedspørgsmål. KOM I GANG!  
-
+# 5-O
+Teknologi: 5  
+Feedback: 4  
+Produktivitet: 5  
+Ordstyring: 4,66  
+  
 # Fredag - Projektarbejde  
 
 ### Sted:               
