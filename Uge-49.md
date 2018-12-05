@@ -82,22 +82,45 @@ Ordstyring: 4,66
 # Onsdag - Projektarbejde  
 ### Sted: Vi mødes foran forelæsningslokalet efter forelæsningen.             
 ### Tidspunkt: 12.00       
-### Tilstede:   
+### Tilstede: Mathias, Patrick, Benjamin og Sebastian. Anders har ikke givet lyd.    
 
 ## Forberedelse: Intet  
 
 ## Dagsorden:  
 - Slavearbejde med GUI.  
 - Få vist attack-level og karakter-level.  
-- Tilpasse output-tekst i textField.
+- Tilpasse output-tekst i textField.  
+- Udarbejde spørgeskema og sende det ud.  
 ## Referat:  
-- 
+- Vi startede ud med en frokostpause på 30 min.  
+- Vi ønskede at få et større GUI output, altså en større skærm, men det voldte store problemer i forhold til placeringen af de øvrige knapper, da de blev flyttet rundt. Vi løste problemet ved at åbne et nyt vindue med hhv.  monstre, curse og items. Vi implementerede close window-knapper i Help og de kort, som bliver forstørret op i et nyt vindue.  
+- Vi mergede OneTimeUse, Multiplyer og Test af GUI til én branch, der forsat hedder TestafGUI.  
+- GUI og OneTimeUse er blevet implementeret.  
+- De resterende kort er blevet lavet grafisk, men stort set alle kort mangler at blive kodet ind i spillet.  
+- Level og attacklevel er blevet implementeret i GUI.  
 5-0:  
-- Produktivitet: 
-- Fremmøde: 
-- Fysiske rammer: 
-- Teknologi:   
-- Motivation: 
+- Produktivitet: 3,25  
+- Fremmøde: 4,25  
+- Fysiske rammer: 3,5  
+- Teknologi: 4,5    
+- Motivation: 2,5  
+
+# Torsdag- Projektarbejde  
+
+### Sted: Efter forelæsning / bygning 44                
+### Tidspunkt: 14-16           
+### Tilstede:             
+
+## Forberedelse:  
+- Evt. Mathias designer terningebilleder.  
+- Evt. Benjamin lægge kort ind i koden.  
+## Dagsorden:  
+- GUI-terning  
+- Få inventory til at virke.  
+- Test  
+- GUI-monster, curse og itemkort.
+- Evt. multiplayer.  
+## Referat:  
 
 # Fredag - Projektarbejde  
 
