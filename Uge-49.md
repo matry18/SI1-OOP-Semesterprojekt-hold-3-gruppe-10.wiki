@@ -109,7 +109,7 @@ Ordstyring: 4,66
 
 ### Sted: Efter forelæsning / bygning 44                
 ### Tidspunkt: 14-16           
-### Tilstede:             
+### Tilstede: Patrick, Benjamin, Sebastian og Mathias. Ingen lyd fra Anders.              
 
 ## Forberedelse:  
 - Evt. Mathias designer terningebilleder.  
@@ -121,11 +121,25 @@ Ordstyring: 4,66
 - GUI-monster, curse og itemkort.
 - Evt. multiplayer.  
 ## Referat:  
+- Benjamin har lavet som hjemmearbejde indskrevet de sidste monstre, curse og itemkort ind i koden.  
+- Mathias har lavet grafiske billeder af terningen, alle seks versioner.  
+- Mathias har lavet vinduet til al inventory og click-and-close-funktion for alle vinduer. Men funktionaliteten i at vise billedet er ikke implementeret.  
+- Der blev arbejdet på at få vist inventory kort som store kort, når der klikkes på disse. Dette voldte nogle problemer, som blev løst. Undervejs blev der taget beslutning om, lave nogle blanke kort, som udfylder pladsen på items der ikke er indsamlet endnu.  
+- Der blev lavet defeault-kort til inventory.  
+- Der blev lavet startmenu til spillet.  
+- Problem med at få vist terningebilledet. Som løsning kan man lave et nyt vindue, der åbner terningebilledet, for at teste vores if else-statement.  
 
+5-0:  
+- Produktivitet: 4,5  
+- Fremmøde: 4,0  
+- Fysiske rammer: 3,5  
+- Teknologi: 5    
+- Motivation: 3,5    
+  
 # Fredag - Projektarbejde  
 
-### Sted:               
-### Tidspunkt:            
+### Sted: Samme lokale som altid.                
+### Tidspunkt: Kl. 8.00 for Benjamin og gerne flere. Ellers kl. 10.00 for resten, der ikke møder op kl. 8.00            
 ### Tilstede:             
 
 ## Forberedelse:  
