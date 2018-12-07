@@ -148,13 +148,13 @@ Ordstyring: 4,66
 ## Dagsorden:  
   
 ## Referat:  
-- Patrick forsøgte sig med at lave en delay på dice roll-vinduet med en auto-close-funktion, men kunne ikke få det til at virke. Så det blev udeladt.  
+- Patrick forsøgte sig med at lave en delay på dice roll-vinduet med en auto-close-funktion, men kunne ikke få det til at virke. Så det blev udeladt. Patrick opdagede et problem med, at man altid kunne kalde flee-funktionen og få vist en terning, også udenfor kamp. Dette blev rettet.  
 - Benjamin og Sebastian kørte test på programmet, samt dokumentation for test.  
-- Mathias arbejdede med layoutet for knapper, deres fare og font.  
+- Mathias arbejdede med layoutet for knapper, deres farve og font.   
 
 5-0:  
-- Produktivitet: 
-- Fremmøde: 
-- Fysiske rammer: 
-- Teknologi:     
-- Motivation: 
+- Produktivitet: 4,75  
+- Fremmøde: 4    
+- Fysiske rammer: 4,75  
+- Teknologi: 5  
+- Motivation: 4  
