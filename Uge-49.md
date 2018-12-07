@@ -140,10 +140,21 @@ Ordstyring: 4,66
 
 ### Sted: Samme lokale som altid.                
 ### Tidspunkt: Kl. 8.00 for Benjamin og gerne flere. Ellers kl. 10.00 for resten, der ikke møder op kl. 8.00            
-### Tilstede:             
+### Tilstede: Benjamin, Patrick og Mathias. Anders Sebastian har ikke givet lyd og Sebastian mødte senere op.  
 
 ## Forberedelse:  
+- Mathias havde fået funktionaliteten til roll die som pop windue med click and close-funktion. Der blev tilføjet lidt i Help window-teksten, samt rettet lidt i layout-teksten så skriftfarve og skrifttype matcher hinanden.  
 
 ## Dagsorden:  
   
 ## Referat:  
+- Patrick forsøgte sig med at lave en delay på dice roll-vinduet med en auto-close-funktion, men kunne ikke få det til at virke. Så det blev udeladt.  
+- Benjamin og Sebastian kørte test på programmet, samt dokumentation for test.  
+- Mathias arbejdede med layoutet for knapper, deres fare og font.  
+
+5-0:  
+- Produktivitet: 
+- Fremmøde: 
+- Fysiske rammer: 
+- Teknologi:     
+- Motivation: 
