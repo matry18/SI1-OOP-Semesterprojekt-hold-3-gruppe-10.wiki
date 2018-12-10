@@ -35,7 +35,10 @@ Benjamin, Mathias, Patrick og Sebastian
 ## Forberedelse:     
 
 ## Dagsorden:  
-  
+- problemformulering  
+- multiplayer  
+- mht. eventuelt manglende gruppemedlem til underskrift  
+- hvordan skal vi underskrive rapporten?   
 ## Referat:  
   
 # Fredag - Projektarbejde  
