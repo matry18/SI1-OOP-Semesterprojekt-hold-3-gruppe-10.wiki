@@ -13,17 +13,33 @@ Benjamin, Mathias, Patrick og Sebastian
 - GUI til multiplayer  
 - spørgeskema  
 ## Referat:  
-
+- Fået fikset layout mht. startmenu (tilføjet singleplayer og multiplayer knap tilføjet) , og fmxl-controlleren.   
+- Skrevet på rapport; ordliste, forord, læsevejledning, tidsplan og kravspecifikationer for 2. itteration.   
+- Udkast til spørgeskema, som skal hjælpe til at besvare vores hovedspørgsmål lavet.   
+- Tilføjet multiplayer til GUI, ændret multiplayer så det fungere med GUI, lavet metode til at tjekke for multiplayer.
+- Inventory ændret så den virker til multiplayer.   
+- end turn knap tilføjet til multiplayer kun.       
+- Oprydning i koden.  
+  
+# 5-0  
+- Produktivitet: 4,5  
+- Fremmøde: 4  
+- Fysiske rammer: 4  
+- Teknologi: 5  
+- Motivation: 4  
   
 # Tirsdag - Projektarbejde  
-### Sted:              
-### Tidspunkt:        
+### Sted: Ø29-507-2             
+### Tidspunkt: 10:00 Mathias møder senere.       
 ### Tilstede:         
 
 ## Forberedelse:  
-
+- Benjamin læser op på executable .jar for GUI.  
 ## Dagsorden:  
-
+- rapport   
+- output tekstfelt i GUI  
+- refaktorering af World of Zuul   
+- Debugging testing af spil  
 ## Referat:  
   
 # Tirsdag - Vejledermøde  
@@ -35,8 +51,7 @@ Benjamin, Mathias, Patrick og Sebastian
 ## Forberedelse:     
 
 ## Dagsorden:  
-- problemformulering  
-- multiplayer  
+- problemformulering: hvordan besvare vi den bedst muligt (undersøgelse eller samtale efter spillet er gennemført)  
 - mht. eventuelt manglende gruppemedlem til underskrift  
 - hvordan skal vi underskrive rapporten?   
 ## Referat:  
