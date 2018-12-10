@@ -12,6 +12,7 @@ Benjamin, Mathias, Patrick og Sebastian
 - multiplayer  
 - GUI til multiplayer  
 - spørgeskema  
+- Fordeling af afnsit i rapporten   
 ## Referat:  
 - Fået fikset layout mht. startmenu (tilføjet singleplayer og multiplayer knap tilføjet) , og fmxl-controlleren.   
 - Skrevet på rapport; ordliste, forord, læsevejledning, tidsplan og kravspecifikationer for 2. itteration.   
