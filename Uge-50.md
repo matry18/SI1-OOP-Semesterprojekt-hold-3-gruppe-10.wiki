@@ -71,6 +71,19 @@ Benjamin, Sebastian og Mathias (som kom senere)
 - Bare skriv navne på forsiden af rapporten, ikke noget med at scanne underskrift ind.  
 - Kunne man øge interessen for, at købe det originale spil?  
 - Kan måske lave executable ved at compile og bruge windows exe.  
+# Onsdag - Projektarbejde  
+
+### Sted: Hovedtrappen i TEK             
+### Tidspunkt: 10:00           
+### Tilstede:             
+
+## Forberedelse:  
+Benjamin får lavet "hjælp fra andre" funktionen færdig
+## Dagsorden:  
+- Lave en executable  
+- Arbejde med rapporten  
+- Fordeling af arbejdsopgaver i rapporten  
+## Referat:  
 
 # Fredag - Projektarbejde  
 
