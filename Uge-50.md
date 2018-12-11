@@ -33,7 +33,7 @@ Benjamin, Mathias, Patrick og Sebastian
 ### Sted: Ø29-507-2             
 ### Tidspunkt: 10:00 Mathias møder senere.       
 ### Tilstede:         
-
+Benjamin, Sebastian og Mathias (som kom senere)
 ## Forberedelse:  
 - Benjamin læser op på executable .jar for GUI.  
 ## Dagsorden:  
