@@ -8,3 +8,6 @@ Krav til projektaflevering: https://docs.google.com/document/d/1537g6xkN9z9LAwfT
   
 Projektarbejde drev:  
 https://drive.google.com/drive/folders/14kkAY_hRwFN-LsWECZHz_ESqB_xY1SfR?usp=sharing
+
+Link til undersøgelsen:
+https://docs.google.com/forms/d/1U8PsLSE40LkTJVH_TNWiLf-S_kYWYbXZaaQtMkVSl6A/edit 
