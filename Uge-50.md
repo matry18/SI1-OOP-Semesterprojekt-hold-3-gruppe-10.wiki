@@ -42,7 +42,16 @@ Benjamin, Sebastian og Mathias (som kom senere)
 - refaktorering af World of Zuul   
 - Debugging testing af spil  
 ## Referat:  
-  
+- Lavet en funktion, så spillere (i multiplayer) kan hjælpe hinanden i form af en attack bonus.  
+- Opretter vinduer + knapper til ovenstående "hjælp fra andre" funktionen  
+- Videre arbejde med rapporten  
+- Færdiggørelse af undersøgelse, samt sendt den afsted til Sebastian's familie.  
+### 5-0  
+- Produktivitet: 3  
+- Fremmøde: 3  
+- Fysiske rammer: 5  
+- Teknologi: 3  
+- Motivation: 2  
 # Tirsdag - Vejledermøde  
 
 ### Sted:            
