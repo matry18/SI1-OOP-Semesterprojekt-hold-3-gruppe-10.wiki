@@ -56,7 +56,13 @@ Benjamin, Sebastian og Mathias (som kom senere)
 - mht. eventuelt manglende gruppemedlem til underskrift  
 - hvordan skal vi underskrive rapporten?   
 ## Referat:  
-  
+- Startede ud med at snakke om problemformulering, og en eventuel løsning mht. spillet ikke kan sendes ud til brugerpanel.  
+- Stackoverflow i FXML som løsning til en executable.   
+- Brug af åbne spørgsmål; hvor meget spiller I? Man kan så spørge efter lidt tid; hvor meget spiller I nu? Ikke brug af ledende spørgsmål   
+- Bare skriv navne på forsiden af rapporten, ikke noget med at scanne underskrift ind.  
+- Kunne man øge interessen for, at købe det originale spil?  
+- Kan måske lave executable ved at compile og bruge windows exe.  
+
 # Fredag - Projektarbejde  
 
 ### Sted:               
