@@ -75,16 +75,20 @@ Benjamin, Sebastian og Mathias (som kom senere)
 
 ### Sted: Hovedtrappen i TEK             
 ### Tidspunkt: 10:00           
-### Tilstede:             
+### Tilstede: Patrick, Benjamin og Mathias. Sebastian havde meldt sig syg.              
 
 ## Forberedelse:  
-Benjamin får lavet "hjælp fra andre" funktionen færdig
+Benjamin får lavet "hjælp fra andre" funktionen færdig.  
 ## Dagsorden:  
 - Lave en executable  
 - Arbejde med rapporten  
+- Text area output.  
 - Fordeling af arbejdsopgaver i rapporten  
 ## Referat:  
-
+- Benjamin har arbejdet med bugs fix for multiplayer der hjemme. I den arbejdsproces blev der opdaget en række andre bugs, som delvist blev løst. En feature der ikke er blevet løst er følgende use case: Spiller 1 møder et monster og beder om hjælp fra spiller 2, der svarer ja. De er fortsat ikke stærke nok til at besejre monsteret og spiller 1 slutter sin tur. Spiller 2 går rundt og stiger i levels og slutter sin tur. Spiller 1 forsøger at besejre monsteret igen, men attack level er ikke blevet reset.  
+- Der blev arbejdet med executable.  
+- Der blev arbejdet med text output.  
+- Der blev arbejdet på rapporten.  
 # Fredag - Projektarbejde  
 
 ### Sted:               
