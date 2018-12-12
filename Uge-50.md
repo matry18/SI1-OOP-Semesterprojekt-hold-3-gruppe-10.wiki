@@ -89,6 +89,27 @@ Benjamin får lavet "hjælp fra andre" funktionen færdig.
 - Der blev arbejdet med executable.  
 - Der blev arbejdet med text output.  
 - Der blev arbejdet på rapporten.  
+- Multiplayer-debugs.  
+- Kodeoprydning.  
+### 5-0  
+- Produktivitet:   
+- Fremmøde: 3  
+- Fysiske rammer: 3  
+- Teknologi: 4,66  
+- Motivation: 3,33  
+- Produktivitet: 4  
+# Torsdag - Projektarbejde  
+
+### Sted: Hovedindgangen i TEK                
+### Tidspunkt: 10.00           
+### Tilstede:             
+
+## Forberedelse:  
+- Intet.  
+## Dagsorden:  
+  
+## Referat:  
+
 # Fredag - Projektarbejde  
 
 ### Sted:               
