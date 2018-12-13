@@ -91,8 +91,7 @@ Benjamin får lavet "hjælp fra andre" funktionen færdig.
 - Der blev arbejdet på rapporten.  
 - Multiplayer-debugs.  
 - Kodeoprydning.  
-### 5-0  
-- Produktivitet:   
+### 5-0    
 - Fremmøde: 3  
 - Fysiske rammer: 3  
 - Teknologi: 4,66  
@@ -112,11 +111,22 @@ Benjamin, Mathias, Patrick og Sebastian
 - debugging og testing af koden  
 ## Referat:  
 - Centralkoden, under hovedteksten: centrale dele af programkoden. Skal vi kopiere vores kode ind i projektrapporten? (spørgsmål til vejleder møde tirsdag 18/12)
+- Projektrapportskrivning:
+Teoriafsnit (færdigt), korrektur, formål iteration 1 (færdig), formål iteration 2, fysisk design i begge iterationer, kendte fejl iteration 1(færdig), Brugergrænseflade iteration 1.
+- Kommentarer i koden, ryddet op i kode, og bugfixes
+- Merged master.
+- UML diagram påbegyndt.
+### 5-0  
+- Fremmøde: 4  
+- Fysiske rammer: 3  
+- Teknologi: 4,5  
+- Motivation: 4  
+- Produktivitet: 4,5 
 # Fredag - Projektarbejde  
 
-### Sted:               
-### Tidspunkt:            
-### Tilstede:             
+### Sted: Ø29-507-2              
+### Tidspunkt: 08:00           
+### Tilstede:            
 
 ## Forberedelse:  
 
