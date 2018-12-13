@@ -20,7 +20,7 @@ Uge 51
 ## Forberedelse:     
 
 ## Dagsorden:  
-  
+- Under hovedteksten i projektrapportkravene: centrale dele af programkoden. Skal vi kopiere vores kode ind i projektrapporten? (spørgsmål til vejleder møde tirsdag 18/12  
 ## Referat:  
   
 # Fredag - Projektarbejde  
