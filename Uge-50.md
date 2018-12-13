@@ -102,14 +102,16 @@ Benjamin får lavet "hjælp fra andre" funktionen færdig.
 
 ### Sted: Hovedindgangen i TEK                
 ### Tidspunkt: 10.00           
-### Tilstede:             
-
+### Tilstede:   
+Benjamin, Mathias, Patrick og Sebastian       
 ## Forberedelse:  
 - Intet.  
 ## Dagsorden:  
-  
+- Fortsat arbejde med projektrapporten  
+- Tilføje kommentarer i koden  
+- debugging og testing af koden  
 ## Referat:  
-
+- Centralkoden, under hovedteksten: centrale dele af programkoden. Skal vi kopiere vores kode ind i projektrapporten? (spørgsmål til vejleder møde tirsdag 18/12)
 # Fredag - Projektarbejde  
 
 ### Sted:               
