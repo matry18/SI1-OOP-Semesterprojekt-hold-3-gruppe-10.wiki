@@ -134,3 +134,13 @@ Anders, Benjamin, Mathias, Patrick og Sebastian
 - Klargøring af kode til aflevering  
 - Videre arbejde med Projektrapporten  
 ## Referat:  
+- Afleveret kode (det var Patrick der afleverede)  
+- Arbejdet med UML (iteration 1 færdiggjort, iteration 2 påbegyndt)  
+- Rapport:
+Brugergrænseflade iteration 2(færdig), korrektur, sammenfatning iteration (færdig), diskussion (næsten færdig), procesrapport, evaluering af projektarbejde (måske færdig).  
+### 5-0  
+- Fremmøde: 4,8  
+- Fysiske rammer: 5  
+- Teknologi: 5  
+- Motivation: 2,8  
+- Produktivitet: 2,4 
