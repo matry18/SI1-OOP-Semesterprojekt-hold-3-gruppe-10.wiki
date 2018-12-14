@@ -1,5 +1,15 @@
 Uge 51  
-  
+# Mandag - Projektarbejde  
+### Sted:              
+### Tidspunkt: 10:00       
+### Tilstede:         
+
+## Forberedelse:  
+- Eventuel videreskrivning af rapporten
+## Dagsorden:  
+- Projektrapport
+## Referat:  
+    
 # Tirsdag - Projektarbejde  
 ### Sted:              
 ### Tidspunkt:        
