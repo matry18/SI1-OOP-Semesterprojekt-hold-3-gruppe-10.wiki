@@ -127,9 +127,10 @@ Teoriafsnit (færdigt), korrektur, formål iteration 1 (færdig), formål iterat
 ### Sted: Ø29-507-2              
 ### Tidspunkt: 08:00           
 ### Tilstede:            
-
+Anders, Benjamin, Mathias, Patrick og Sebastian
 ## Forberedelse:  
 
 ## Dagsorden:  
-  
+- Klargøring af kode til aflevering  
+- Videre arbejde med Projektrapporten  
 ## Referat:  
