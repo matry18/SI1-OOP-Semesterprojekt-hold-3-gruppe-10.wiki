@@ -9,6 +9,8 @@ Uge 51
 ## Dagsorden:  
 - Projektrapport
 ## Referat:  
+- Der bliver individuelt skrevet videre på rapporten.  
+- Det er blevet besluttet at høre Jeppe om, om vi kan holde vejledermødet tidligere i morgen.  
     
 # Tirsdag - Projektarbejde  
 ### Sted:              
