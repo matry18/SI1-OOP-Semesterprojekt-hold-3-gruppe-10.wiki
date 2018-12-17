@@ -11,7 +11,7 @@ Uge 51
 ## Referat:  
 - Der bliver individuelt skrevet videre på rapporten.  
 - Det er blevet besluttet at høre Jeppe om, om vi kan holde vejledermødet tidligere i morgen.  
-- Anders måtte gå kl. 13:40
+- Anders måtte gå kl. 13:40  
 ### 5-0  
 - Produktivitet:   
 - Fremmøde:   
