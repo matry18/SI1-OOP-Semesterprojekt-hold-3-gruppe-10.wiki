@@ -2,7 +2,7 @@ Uge 51
 # Mandag - Projektarbejde  
 ### Sted: Ø33-507-2             
 ### Tidspunkt: 10:00       
-### Tilstede: Anders, Benjamin, Mathias, Patrick og (en håbløst forsinket) Sebastian      
+### Tilstede: Anders (gik igen kl. 13:40), Benjamin, Mathias, Patrick og (en håbløst forsinket) Sebastian      
 
 ## Forberedelse:  
 - Eventuel videreskrivning af rapporten
@@ -11,7 +11,8 @@ Uge 51
 ## Referat:  
 - Der bliver individuelt skrevet videre på rapporten.  
 - Det er blevet besluttet at høre Jeppe om, om vi kan holde vejledermødet tidligere i morgen.  
-- Anders måtte gå kl. 13:40  
+- Lavet i rapporten i dag:  
+Resumé (færdig), perspektivering (færdig), iteration 2 evaluering (færdig fra Sebastians side), UML diagrammer (færdig), design (færdig), procesrapport identifikation (færdig), læring og refleksion (færdig), samarbejde med vejleder (færdig), teori (helt færdig), prototyper (færdig), formidling og kommunikation, diskussion (skal rettes til)  
 ### 5-0  
 - Produktivitet:   
 - Fremmøde:   
