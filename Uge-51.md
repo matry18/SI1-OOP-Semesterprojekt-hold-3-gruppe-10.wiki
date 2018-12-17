@@ -1,8 +1,8 @@
 Uge 51  
 # Mandag - Projektarbejde  
-### Sted:              
+### Sted: Ø33-507-2             
 ### Tidspunkt: 10:00       
-### Tilstede:         
+### Tilstede: Anders, Benjamin, Mathias og Patrick       
 
 ## Forberedelse:  
 - Eventuel videreskrivning af rapporten
