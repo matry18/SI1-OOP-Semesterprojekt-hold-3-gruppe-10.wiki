@@ -11,6 +11,12 @@ Uge 51
 ## Referat:  
 - Der bliver individuelt skrevet videre på rapporten.  
 - Det er blevet besluttet at høre Jeppe om, om vi kan holde vejledermødet tidligere i morgen.  
+### 5-0  
+- Produktivitet:   
+- Fremmøde:   
+- Fysiske rammer:   
+- Teknologi:   
+- Motivation: 
     
 # Tirsdag - Projektarbejde  
 ### Sted:              
