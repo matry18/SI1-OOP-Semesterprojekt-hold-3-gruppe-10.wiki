@@ -14,11 +14,11 @@ Uge 51
 - Lavet i rapporten i dag:  
 Resumé (færdig), perspektivering (færdig), iteration 2 evaluering (færdig fra Sebastians side), UML diagrammer (færdig), design (færdig), procesrapport identifikation (færdig), læring og refleksion (færdig), samarbejde med vejleder (færdig), teori (helt færdig), prototyper (færdig), formidling og kommunikation, diskussion (skal rettes til)  
 ### 5-0  
-- Produktivitet:   
-- Fremmøde:   
-- Fysiske rammer:   
-- Teknologi:   
-- Motivation: 
+- Produktivitet: 3,25  
+- Fremmøde: 4,25   
+- Fysiske rammer: 1  
+- Teknologi: 4,75  
+- Motivation: 3,75
     
 # Tirsdag - Projektarbejde  
 ### Sted:              
