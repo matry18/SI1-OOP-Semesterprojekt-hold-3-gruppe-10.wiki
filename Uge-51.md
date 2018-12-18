@@ -23,7 +23,7 @@ Resumé (færdig), perspektivering (færdig), iteration 2 evaluering (færdig fr
 # Tirsdag - Projektarbejde  
 ### Sted: Ø29-507-2             
 ### Tidspunkt: 10:00       
-### Tilstede: Anders, Benjamin, Mathias og Patrick        
+### Tilstede: Anders, Benjamin, Mathias, Patrick og Sebastian       
 
 ## Forberedelse:  
 
@@ -33,9 +33,9 @@ Resumé (færdig), perspektivering (færdig), iteration 2 evaluering (færdig fr
   
 # Tirsdag - Vejledermøde  
 
-### Sted:            
-### Tidspunkt:        
-### Tilstede:         
+### Sted: Ø29-507-2           
+### Tidspunkt: 12:30       
+### Tilstede: Anders, Benjamin, Mathias, Patrick og Sebastian        
 
 ## Forberedelse:     
 
