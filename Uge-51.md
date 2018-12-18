@@ -30,6 +30,12 @@ Intet
 ## Dagsorden:  
 Få skrevet så meget af rapporten færdig som muligt.  
 ## Referat:  
+### 5-0  
+- Produktivitet: 3,8  
+- Fremmøde: 4,2  
+- Fysiske rammer: 5  
+- Teknologi: 4,8  
+- Motivation: 4  
   
 # Tirsdag - Vejledermøde  
 
