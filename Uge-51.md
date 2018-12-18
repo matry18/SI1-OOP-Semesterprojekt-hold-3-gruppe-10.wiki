@@ -53,7 +53,12 @@ Vi skal være enige om, hvad der skal stå. Finde en fællesnævner og så skriv
 - Det lader til at det er ligegyldigt om vi skriver 'vi' eller 'gruppen'  
 - I sidehovedet må der gerne blive fjernet nogle informationer.  
 - Hav styr på, hvad der kunne være et alternativ til konstruktionsmetoden (skal bare kunnes til eksamen).  
-- Refleksionsdokument senest 2 dage efter eksamen. Afleveres på Blackboard.
+- Refleksionsdokument senest 2 dage efter eksamen. Afleveres på Blackboard.  
+# 5-O
+Teknologi: 5  
+Feedback: 5  
+Produktivitet: 5  
+Ordstyring: 5  
 
 # Onsdag - Projektarbejde  
 ### Sted:  
