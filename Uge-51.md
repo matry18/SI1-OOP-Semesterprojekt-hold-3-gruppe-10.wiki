@@ -21,9 +21,9 @@ Resumé (færdig), perspektivering (færdig), iteration 2 evaluering (færdig fr
 - Motivation: 3,75
     
 # Tirsdag - Projektarbejde  
-### Sted:              
-### Tidspunkt:        
-### Tilstede:         
+### Sted: Ø29-507-2             
+### Tidspunkt: 10:00       
+### Tilstede: Anders, Benjamin, Mathias og Patrick        
 
 ## Forberedelse:  
 
