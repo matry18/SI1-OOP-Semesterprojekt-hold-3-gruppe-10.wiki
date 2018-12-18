@@ -41,7 +41,8 @@ Få skrevet så meget af rapporten færdig som muligt.
 Intet
 ## Dagsorden:  
 - Under hovedteksten i projektrapportkravene: centrale dele af programkoden. Skal vi kopiere vores kode ind i projektrapporten? (spørgsmål til vejleder møde tirsdag 18/12  
-- Punkt 8 kildekode: er der en oversigt over projektets kildekode.
+- Punkt 8 kildekode: er der en oversigt over projektets kildekode.  
+- Håndtering af subjektive holdninger i rapporten.  
 ## Referat:  
   
 # Fredag - Projektarbejde  
