@@ -34,7 +34,7 @@ Få skrevet så meget af rapporten færdig som muligt.
 # Tirsdag - Vejledermøde  
 
 ### Sted: Ø29-507-2           
-### Tidspunkt: 13:15       
+### Tidspunkt: 12:30 (blev så 13:15)       
 ### Tilstede: Anders, Benjamin, Mathias, Patrick og Sebastian        
 
 ## Forberedelse:     
@@ -44,7 +44,35 @@ Intet
 - Punkt 8 kildekode: er der en oversigt over projektets kildekode.  
 - Håndtering af subjektive holdninger i rapporten.  
 ## Referat:  
-  
+- Kildekode:  
+Vedhæfte som javafil. Oversigten skal være en form for oversigt over filstruktur (f.eks. klassefordeling) og evt. Java docs.  
+Centrale dele af kildekoden hentyder til hvor man viser hvordan og hvorfor dele af systemet er bygget op (kunne være kortopbygning eller inventory). "Vi vælger som input parameter... og som output har vi....". Udvælge centrale punkter.  
+- Håndtering af subjektive holdninger:  
+Vi skal være enige om, hvad der skal stå. Finde en fællesnævner og så skrive den ind.  
+- Resumé er én tekst, der indeholder flere punkter. Den skal give alle svar fra opgaven.  
+- Det lader til at det er ligegyldigt om vi skriver 'vi' eller 'gruppen'  
+- I sidehovedet må der gerne blive fjernet nogle informationer.  
+- Hav styr på, hvad der kunne være et alternativ til konstruktionsmetoden (skal bare kunnes til eksamen).  
+
+
+# Onsdag - Projektarbejde  
+### Sted:  
+### Tidspunkt:  
+### Tilstede:  
+
+## Forberedelse:  
+## Dagsorden:  
+## Referat:  
+
+# Torsdag - Projektarbejde  
+### Sted:  
+### Tidspunkt:  
+### Tilstede:  
+
+## Forberedelse:  
+## Dagsorden:  
+## Referat:  
+
 # Fredag - Projektarbejde  
 
 ### Sted:               
