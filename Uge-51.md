@@ -34,7 +34,7 @@ Få skrevet så meget af rapporten færdig som muligt.
 # Tirsdag - Vejledermøde  
 
 ### Sted: Ø29-507-2           
-### Tidspunkt: 12:30       
+### Tidspunkt: 13:15       
 ### Tilstede: Anders, Benjamin, Mathias, Patrick og Sebastian        
 
 ## Forberedelse:     
