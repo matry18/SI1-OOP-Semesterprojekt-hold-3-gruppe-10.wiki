@@ -67,13 +67,16 @@ Produktivitet: 5
 Ordstyring: 5  
 
 # Onsdag - Projektarbejde  
-### Sted:  
-### Tidspunkt:  
-### Tilstede:  
+### Sted: Ø28-507-2 
+### Tidspunkt: 10:00 
+### Tilstede: Anders, Benjamin, Mathias, Patrick og Sebastian 
 
 ## Forberedelse:  
+Intet  
 ## Dagsorden:  
+Skrive videre  
 ## Referat:  
+Korrekturrettelser, og konklusionsskrivning
 
 # Torsdag - Projektarbejde  
 ### Sted:  
