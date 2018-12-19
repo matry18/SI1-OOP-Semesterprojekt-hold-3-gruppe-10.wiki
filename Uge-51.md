@@ -76,7 +76,15 @@ Intet
 ## Dagsorden:  
 Skrive videre  
 ## Referat:  
-Korrekturrettelser, og konklusionsskrivning
+Korrekturrettelser, og konklusionsskrivning.  
+Gennemløb af kontrolskemaet.  
+Formatering.  
+### 5-0  
+- Produktivitet: 3,8
+- Fremmøde: 22/5  
+- Fysiske rammer: 5  
+- Teknologi: 4,8  
+- Motivation: 4,2  
 
 # Torsdag - Projektarbejde  
 ### Sted:  
